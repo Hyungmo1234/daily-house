@@ -1,0 +1,1014 @@
+{
+  "date": "2026-12-06",
+  "date_label": "2026년 12월 6일 (일)",
+  "generated_at": "2026-12-06T02:09+09:00",
+  "keywords_searched": [
+    "부동산",
+    "아파트 매매",
+    "전세",
+    "청약",
+    "주택담보대출",
+    "분양",
+    "재건축"
+  ],
+  "overview": "서울 아파트값이 하락하고 경기 상승폭도 줄었지만, 전월세는 오르는 엇갈린 흐름입니다. 실거주 중심 세제 개편에 따른 매물 변화와 공공매입임대의 아파트 확대 추진이 매수자와 세입자 모두의 관심사로 떠올랐습니다.",
+  "keywords": [
+    "서울집값",
+    "전월세",
+    "재건축",
+    "분양가",
+    "주담대",
+    "주택공급",
+    "세제개편",
+    "매물증가"
+  ],
+  "headline_ids": [
+    "d67a67ffe7d8",
+    "9318da841e68",
+    "cf92680913cd"
+  ],
+  "categories": {
+    "정책·규제": 5,
+    "매매·시세": 10,
+    "금리·대출": 2,
+    "재건축·개발": 2,
+    "분양·청약": 6,
+    "전월세": 2,
+    "기타": 1
+  },
+  "raw_count": 155,
+  "articles": [
+    {
+      "id": "9318da841e68",
+      "title": "\"세금 더 내느니 팔자\"…세법 개정에 '내년 집값' 어떻게 될까",
+      "url": "https://www.newsis.com/view/NISX20261203_0003893534",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014365556?sid=101",
+      "source": "뉴시스",
+      "description": "실거주 중심의 부동산 세제 개편이 확정되면서 내년 다주택자와 고가 주택 보유자들의 매물이 늘어날... 내년 부동산 시장 변화에 대해 이같이 밝혔다. 정 대표는 \"결국 다주택자와 고가 주택을 보유한 고령 1주택자의 세...",
+      "published_at": "2026-12-06T00:00+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매"
+      ],
+      "relevance": 6,
+      "category": "정책·규제",
+      "summary": [
+        "실거주 중심의 부동산 세제 개편이 확정됨",
+        "내년 다주택자와 고가 주택 보유자 매물 증가 전망",
+        "세법 개정에 따른 내년 집값 변화가 논의됨"
+      ],
+      "importance": 5,
+      "tags": [
+        "부동산 세제",
+        "다주택자",
+        "고가 주택"
+      ],
+      "why": "실거주 중심 세제 개편이 확정되면서 내년 다주택자·고가 주택 보유자의 매물 증가 전망이 나왔습니다. 해당 보유자는 세 부담과 매도 계획을 함께 점검할 시점입니다.",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "cf92680913cd",
+      "title": "임차인 있는 집 사들여 ‘공공임대’ 추진… 경기도 전월세 불안 잡을까",
+      "url": "https://www.kyeongin.com/article/1776033",
+      "naver_url": "https://www.kyeongin.com/article/1776033",
+      "source": "경인일보",
+      "description": "정부는 임차인이 거주하고 있어 매매가 쉽지 않은 주택 등을 공공기관이 매입한 뒤 시세보다 저렴한... 이러한 상황에서 정부는 빌라 등 비아파트 위주였던 공공매입임대를 아파트까지 확대키로 했다. 주택...",
+      "published_at": "2026-12-05T16:02+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 8,
+      "category": "정책·규제",
+      "summary": [
+        "정부가 임차인 거주 주택의 공공기관 매입 추진",
+        "매입 주택을 시세보다 저렴한 공공임대로 공급 추진",
+        "비아파트 위주 공공매입임대를 아파트까지 확대키로 함"
+      ],
+      "importance": 5,
+      "tags": [
+        "공공매입임대",
+        "아파트",
+        "전월세"
+      ],
+      "why": "임차인이 사는 주택을 공공이 매입해 시세보다 저렴한 임대로 공급하는 방안이 추진됩니다. 세입자는 아파트까지 확대되는 매입 대상과 실제 공급 조건을 주목할 필요가 있습니다.",
+      "duplicates": 2,
+      "related": [
+        {
+          "source": "sisajournal-e.com",
+          "title": "집주인이 LH로 바뀐다면···얼마나 더 살 수 있을까",
+          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425560"
+        },
+        {
+          "source": "newsq.co.kr",
+          "title": "싸게 사서 싸게 빌려준다, 공공매입임대 통할까 [뉴스Q]",
+          "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501186"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "d67a67ffe7d8",
+      "title": "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일...",
+      "url": "https://www.mk.co.kr/article/12226792",
+      "naver_url": "https://n.news.naver.com/mnews/article/009/0005773700?sid=101",
+      "source": "매일경제",
+      "description": "한국부동산원이 지난 4일 발표한 11월 다섯째 주(30일 기준) 주간아파트가격동향에 따르면 경기도 아파트 매매가격은 전주 대비 0.15% 상승했다. 전주(0.17%)보다 상승폭이 소폭 줄었지만 서울(-0.01%)과 인천(-0.02%)이 나란히...",
+      "published_at": "2026-12-05T09:45+09:00",
+      "keywords": [
+        "아파트 매매",
+        "주택담보대출"
+      ],
+      "relevance": 6,
+      "category": "매매·시세",
+      "summary": [
+        "11월 다섯째 주 경기 아파트값이 0.15% 상승함",
+        "경기 상승폭은 전주 0.17%보다 소폭 축소됨",
+        "서울은 0.01%, 인천은 0.02% 하락함"
+      ],
+      "importance": 4,
+      "tags": [
+        "한국부동산원",
+        "경기도",
+        "아파트값"
+      ],
+      "why": "서울·인천 아파트값은 하락했지만 경기는 상승해 지역별 흐름이 갈렸습니다. 실수요자는 수도권 전체 방향보다 매수하려는 지역의 가격 흐름을 따져야 합니다.",
+      "duplicates": 4,
+      "related": [
+        {
+          "source": "sisafocus.co.kr",
+          "title": "[이슈] 서울 아파트값 '94주 상승세' 꺾였지만…실수요자 부담 여전",
+          "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368495"
+        },
+        {
+          "source": "thepublic.kr",
+          "title": "강남서 시작된 '찬바람'…서울 아파트값 상승세 결국 꺾였다",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=329990"
+        },
+        {
+          "source": "theguru.co.kr",
+          "title": "서울 아파트값 95주 만에 하락 전환…송파 0.57%↓·강남 0.35%↓",
+          "url": "https://www.theguru.co.kr/news/article.html?no=110576"
+        },
+        {
+          "source": "비즈워치",
+          "title": "서울 아파트값 95주만에 내렸지만…15개구 상승",
+          "url": "https://news.bizwatch.co.kr/article/real_estate/2026/12/04/0002"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "a581dc577418",
+      "title": "호가와 실거래가의 간극, 진짜 집값은 얼마인가?[손바닥부동산]",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01535046645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "naver_url": "https://n.news.naver.com/mnews/article/018/0006420606?sid=101",
+      "source": "이데일리",
+      "description": "2025년 10·15 부동산 대책에서는 수도권·규제지역의 주택구입 목적 주택담보대출 한도를 주택 시가 15억원 이하 6억원, 15억원 초과~25억원 이하 4억원, 25억원 초과 2억원으로 차등 적용했다. 최대 대출한도를 기준으로...",
+      "published_at": "2026-12-05T07:02+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 6,
+      "category": "금리·대출",
+      "summary": [
+        "10·15 대책에서 주택 시가별 주담대 한도를 차등 적용함",
+        "수도권·규제지역의 주택구입 목적 주담대가 대상임",
+        "시가 구간별 대출한도는 각각 6억·4억·2억원임"
+      ],
+      "importance": 5,
+      "tags": [
+        "10·15 부동산 대책",
+        "주택담보대출",
+        "대출한도"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "a38daa9fb516",
+      "title": "현대건설, 압구정3구역 재건축 도급계약…역대 최대 5.5조원 규모",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/05/2026120590073.html",
+      "naver_url": "https://n.news.naver.com/mnews/article/448/0000655504?sid=101",
+      "source": "TV조선",
+      "description": "현대건설이 서울 강남구 압구정3구역 재건축사업의 공사도급계약을 체결했다. 총 공사비는 5조 5462억... 압구정3구역 재건축사업은 서울시 강남구 압구정동 일대 현대아파트 1~7차와 10·13·14차, 대림빌라트 등 기존...",
+      "published_at": "2026-12-05T16:37+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 4,
+      "category": "재건축·개발",
+      "summary": [
+        "현대건설이 압구정3구역 재건축 도급계약을 체결함",
+        "총 공사비는 역대 최대인 5조 5462억원 규모",
+        "강남구 압구정동 현대아파트와 대림빌라트 등이 대상"
+      ],
+      "importance": 4,
+      "tags": [
+        "현대건설",
+        "압구정3구역",
+        "재건축"
+      ],
+      "why": "",
+      "duplicates": 2,
+      "related": [
+        {
+          "source": "news.bbsi.co.kr",
+          "title": "현대건설, 5.5조 규모 압구정3구역 재건축 본격화",
+          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122943"
+        },
+        {
+          "source": "srtimes.kr",
+          "title": "현대건설, 5조5,462억원 규모 압구정3구역 재건축 공사도급계약 체결",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=219537"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "016d0c50bcbd",
+      "title": "평당 1억원 육박…반포 아파트 분양가 새 역사",
+      "url": "https://magazine.hankyung.com/business/article/202612051234b",
+      "naver_url": "https://n.news.naver.com/mnews/article/050/0000114185?sid=101",
+      "source": "한국경제",
+      "description": "서울 반포에서 3.3㎡당 1억원에 육박하는 일반분양가가 나왔다. 분양가상한제가 적용된 아파트 가운데 역대 최고가다. 5일 건설업계에 따르면 서초구 분양가심사위원회는 반포주공1단지 1·2·4주구 재건축...",
+      "published_at": "2026-12-05T12:52+09:00",
+      "keywords": [
+        "분양",
+        "재건축",
+        "청약",
+        "주택담보대출"
+      ],
+      "relevance": 8,
+      "category": "분양·청약",
+      "summary": [
+        "서울 반포 일반분양가가 3.3㎡당 1억원에 육박함",
+        "분양가상한제 적용 아파트 중 역대 최고가 기록",
+        "반포주공1단지 1·2·4주구 재건축 관련 분양가 소식"
+      ],
+      "importance": 4,
+      "tags": [
+        "반포",
+        "분양가상한제",
+        "반포주공1단지"
+      ],
+      "why": "",
+      "duplicates": 9,
+      "related": [
+        {
+          "source": "apnews.kr",
+          "title": "분양가상한제 적용 '디에이치 반포124', 1,801가구 일반공급 예정... 청약...",
+          "url": "https://www.apnews.kr/news/articleView.html?idxno=3053842"
+        },
+        {
+          "source": "세계일보",
+          "title": "분양가상한제 역대 최고가 찍은 아파트 어디?…평당 1억원 육박",
+          "url": "https://www.segye.com/newsView/20261204514502?OutUrl=naver"
+        },
+        {
+          "source": "theviewers.co.kr",
+          "title": "‘디에이치 반포124’ 분양가 3.3㎡당 9768만원…시세차익에 청약시장 관...",
+          "url": "https://theviewers.co.kr/View.aspx?No=4344812"
+        },
+        {
+          "source": "getnews.co.kr",
+          "title": "디에이치 반포124, 분양가상한제 적용에 3.3㎡당 9768만원 확정",
+          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889456"
+        },
+        {
+          "source": "채널A",
+          "title": "반포 분양가 평당 9768만원…분상제 역대 최고",
+          "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563110"
+        },
+        {
+          "source": "getnews.co.kr",
+          "title": "디에이치 반포124 분양가 평당 9768만원…분상제 역대 최고",
+          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889660"
+        },
+        {
+          "source": "서울경제",
+          "title": "평당 1억 육박해도 시세보다 20억 싸다…반포124 청약 돌입[집슐랭]",
+          "url": "https://www.sedaily.com/article/20123098?ref=naver"
+        },
+        {
+          "source": "pinpointnews.co.kr",
+          "title": "디에이치 반포124, 분상제 최고가로 일반분양 나선다",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511385"
+        },
+        {
+          "source": "rcast.co.kr",
+          "title": "디에이치 반포124, 일반분양 당첨자 '대한민국 역대급 로또' 터진다",
+          "url": "https://www.rcast.co.kr/news/articleView.html?idxno=32250"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "ce7914432b6c",
+      "title": "[박근종 칼럼] 하락세로 돌아선 서울 집값, 안심 말고 양질의 주택 공급...",
+      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771743",
+      "naver_url": "https://www.mhns.co.kr/news/articleView.html?idxno=771743",
+      "source": "mhns.co.kr",
+      "description": "한국부동산원이 지난 12월 3일 발표한'전국 주택가격 동향 조사 : 2026년 11월 5주(11월 30일 기준) 주간 아파트 가격 동향'에 따르면서울 아파트 매매가격 지수는 전주 대비 0.01% 내리며 94주 연속 상승 행진에 마침표를...",
+      "published_at": "2026-12-05T10:10+09:00",
+      "keywords": [
+        "아파트 매매",
+        "주택담보대출",
+        "재건축"
+      ],
+      "relevance": 8,
+      "category": "매매·시세",
+      "summary": [
+        "한국부동산원이 12월 3일 주간 아파트 가격 동향을 발표함",
+        "2026년 11월 30일 기준 서울 아파트 매매지수가 0.01% 하락함",
+        "서울 아파트값이 94주 연속 상승을 마치고 하락 전환함"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울 집값",
+        "한국부동산원",
+        "주간 아파트 가격"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "2e31bfa446ce",
+      "title": "8만3000건 쌓인 아파트 매물…보유세 확정되면 싹 사라진다?",
+      "url": "https://www.newsis.com/view/NISX20261205_0003896951",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014365584?sid=101",
+      "source": "뉴시스",
+      "description": "지난 4일 이건록 미래공간연구소 대표는 자신의 유튜브 채널 '부동산 쿨TV'에서 최근 매물 증가가 장기적인 흐름이 아닐 수 있다며 이같이 내다봤다. 이 대표는 아파트 매매가격과 매물 수의 변화를 짚으며 \"매매가격들은...",
+      "published_at": "2026-12-06T01:22+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매"
+      ],
+      "relevance": 6,
+      "category": "매매·시세",
+      "summary": [
+        "아파트 매물이 8만3000건 쌓인 것으로 보도됨",
+        "이건록 미래공간연구소 대표가 지난 4일 시장을 분석함",
+        "최근 매물 증가가 장기 흐름은 아닐 수 있다고 전망함"
+      ],
+      "importance": 3,
+      "tags": [
+        "아파트 매물",
+        "보유세",
+        "이건록"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "fdceec830c84",
+      "title": "“2022년과는 다르다”…강남 집값 빠져도 대세 하락 아닌 이유",
+      "url": "https://www.munhwa.com/article/11636518?ref=naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/021/0002837892?sid=101",
+      "source": "문화일보",
+      "description": "서울 강남과 서초 아파트값이 수개월째 하락하는 가운데 부동산 시장이 과거와 같은 대세 하락으로 이어지지는 않을 것이라는 전망이 나왔다. 김학렬 스마트튜브 부동산조사연구소 소장은 지난 3일 구독자 52만명의...",
+      "published_at": "2026-12-06T00:57+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매",
+        "전세"
+      ],
+      "relevance": 4,
+      "category": "매매·시세",
+      "summary": [
+        "서울 강남·서초 아파트값이 수개월째 하락함",
+        "대세 하락으로 이어지지는 않을 것이라는 전망 제기",
+        "김학렬 스마트튜브 부동산조사연구소장이 전망 제시"
+      ],
+      "importance": 3,
+      "tags": [
+        "강남",
+        "서초",
+        "아파트값"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "뉴시스",
+          "title": "\"이번 하락은 2022년과 다르다\"…강남 집값 빠져도 대세 하락 아닌 이유",
+          "url": "https://www.newsis.com/view/NISX20261204_0003895435"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "eafc20b9ed9b",
+      "title": "\"서울 집값은 주춤하는데 전셋값은 급등\"…내년 전세대란 경고",
+      "url": "https://www.newsis.com/view/NISX20261204_0003895514",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014365548?sid=101",
+      "source": "뉴시스",
+      "description": "지난 3일 정태익 더하이에듀 대표는 자신의 유튜브 채널 '부읽남TV_내집마련부터건물주까지'에서 최근 부동산 시장을 분석하며 매매가격과 전셋값의 엇갈린 흐름을 짚었다. 정 대표는 \"서울 집값 상승폭이 팍팍 줄어들고...",
+      "published_at": "2026-12-06T00:00+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매",
+        "전세"
+      ],
+      "relevance": 7,
+      "category": "전월세",
+      "summary": [
+        "서울 집값은 주춤한 반면 전셋값은 급등한다고 보도됨",
+        "정태익 더하이에듀 대표가 지난 3일 시장 흐름을 분석함",
+        "매매가격과 전셋값의 엇갈린 흐름을 유튜브에서 짚음"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울 전셋값",
+        "전세",
+        "정태익"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "35333c1010c1",
+      "title": "“15%씩 깎아도 팔릴까 말까” 콧대높던 여의도 재건축도 1년 새 6억 빠...",
+      "url": "https://biz.heraldcorp.com/article/10960204?ref=naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/016/0002733022?sid=101",
+      "source": "헤럴드경제",
+      "description": "부동산 빅데이터플랫폼 아실에 따르면, 지난 5일 기준 영등포구 여의도동 아파트 매매 매물은 864건으로 반 년 전(534건)과 비교하면 62% 급증했다. 이 같은 하락 흐름은 통계 지표로도 나타나고 있다. 한국부동산원 주간...",
+      "published_at": "2026-12-05T23:50+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매",
+        "주택담보대출",
+        "재건축"
+      ],
+      "relevance": 5,
+      "category": "매매·시세",
+      "summary": [
+        "지난 5일 기준 여의도동 아파트 매매 매물은 864건임",
+        "반년 전 534건과 비교해 매매 매물이 62% 급증함",
+        "여의도 재건축에서도 1년 새 6억원 하락 사례 등장함"
+      ],
+      "importance": 3,
+      "tags": [
+        "여의도",
+        "재건축",
+        "매매 매물"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "f63ce1d942cf",
+      "title": "HUG, 미분양관리지역 5곳으로 확대…천안·거제 신규 지정",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90908",
+      "naver_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90908",
+      "source": "industrynews.co.kr",
+      "description": "인더스트리뉴스 하용성 기자 주택도시보증공사(HUG)가 충남 천안시와 경남 거제시를 미분양관리지역으로 신규 지정하면서 전국 미분양관리지역이 5곳으로 늘어났다. 해당 지역의 미분양 주택은 전국 미분양 물량의...",
+      "published_at": "2026-12-05T20:50+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 8,
+      "category": "분양·청약",
+      "summary": [
+        "HUG가 천안·거제를 미분양관리지역으로 신규 지정함",
+        "충남 천안시와 경남 거제시가 신규 지정 대상임",
+        "이번 지정으로 전국 미분양관리지역이 5곳으로 확대됨"
+      ],
+      "importance": 3,
+      "tags": [
+        "미분양관리지역",
+        "천안",
+        "거제"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "e4bca08bea0d",
+      "title": "법원 “구룡마을 판잣집은 ‘비주택’…분양권 공급 대상 아냐”",
+      "url": "https://www.munhwa.com/article/11636492?ref=naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/021/0002837866?sid=102",
+      "source": "문화일보",
+      "description": "공사는 2023년 11월 주거용 무허가건축물임이 확인된 타인의 토지상 주거용 건축물을 소유하고 거주하는 자에게는 분양주택 공급받을 권리를 부여하고, 비주택 등에서 거주하고 있는 자에게는 임대주택을 공급받을 권리를...",
+      "published_at": "2026-12-05T16:25+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 8,
+      "category": "정책·규제",
+      "summary": [
+        "법원이 구룡마을 판잣집을 비주택으로 판단함",
+        "구룡마을 판잣집은 분양주택 공급 대상이 아니라고 판단함",
+        "공사는 비주택 거주자에게 임대주택 공급 권리를 부여함"
+      ],
+      "importance": 3,
+      "tags": [
+        "구룡마을",
+        "분양권",
+        "비주택"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "a6e1ce1dffa0",
+      "title": "국민 10명 중 3명이 60세 이상⋯분양형 시니어하우스 주목",
+      "url": "https://www.etoday.co.kr/news/view/2656884",
+      "naver_url": "https://www.etoday.co.kr/news/view/2656884",
+      "source": "이투데이",
+      "description": "분양형 노인복지주택은 일반 아파트처럼 소유권을 취득할 수 있다. 관련 법령과 자격 요건에 따라 매매·상속·증여가 가능하다. 일정 요건을 충족하면 주택연금에 가입하거나 입주 자격을 갖춘 수요자에게 전세나...",
+      "published_at": "2026-12-05T15:02+09:00",
+      "keywords": [
+        "아파트 매매",
+        "전세",
+        "청약",
+        "분양"
+      ],
+      "relevance": 6,
+      "category": "기타",
+      "summary": [
+        "분양형 노인복지주택은 소유권 취득이 가능함",
+        "관련 법령과 자격 요건에 따라 매매·상속·증여 가능",
+        "일정 요건 충족 시 주택연금 가입이 가능함"
+      ],
+      "importance": 3,
+      "tags": [
+        "시니어하우스",
+        "노인복지주택",
+        "주택연금"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "45763c783292",
+      "title": "\"10억 아파트 고작 3000만원 올랐다\" 믿었는데...같은 주택, 다른 통계 [...",
+      "url": "https://www.fnnews.com/news/202612041550460701",
+      "naver_url": "https://n.news.naver.com/mnews/article/014/0005614701?sid=101",
+      "source": "파이낸셜뉴스",
+      "description": "서울 아파트 매매가 2007년 ~ 2025년 실거래와 표본 통계를 보면 2008년과 2009년에 차이가 심했다. 실거래지수는 서울 아파트값이 2008년에 -10.22% 변동률을 기록했다고 전하고 있다. 반면 월간 표본통계는 7.12% 뛰었다....",
+      "published_at": "2026-12-05T14:00+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 5,
+      "category": "매매·시세",
+      "summary": [
+        "서울 아파트 실거래·표본 통계가 2008~2009년 큰 차이를 보임",
+        "2008년 실거래지수상 서울 아파트값은 10.22% 하락함",
+        "같은 해 월간 표본통계에서는 7.12% 상승한 것으로 나타남"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울 아파트",
+        "실거래지수",
+        "표본통계"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "1313722b98ed",
+      "title": "집값 주춤하는데 전월세는 급등…\"내 집 마련 기회 될 수도\"",
+      "url": "https://www.newsis.com/view/NISX20261205_0003896924",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014365274?sid=101",
+      "source": "뉴시스",
+      "description": "특히 재건축초과이익환수제에 따른 정비사업 지연 가능성과 정부 공급대책의 더딘 진행, 공사비 상승 등을 고려하면 공급 부족 문제가 단기간에 해소되기는 어렵다고 전망했다. 반면 매매 매물 증가세는 일시적인 현상에...",
+      "published_at": "2026-12-05T13:19+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 5,
+      "category": "전월세",
+      "summary": [
+        "집값이 주춤한 가운데 전월세는 급등하는 흐름임",
+        "재건축초과이익환수제에 따른 정비사업 지연 가능성을 제기함",
+        "공급대책 지연과 공사비 상승으로 단기 공급난 해소가 어렵다고 전망함"
+      ],
+      "importance": 3,
+      "tags": [
+        "전월세",
+        "주택 공급",
+        "재건축초과이익환수제"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "4b535b4fc96d",
+      "title": "다음 주 전국 12개 단지 9천666가구 청약…세종·용인 대단지 분양",
+      "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005977580",
+      "naver_url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005977580",
+      "source": "MBN",
+      "description": "다음 주 전국 12개 단지에서 9천600여가구의 청약이 진행됩니다. 세종과 경북 등 지방에서 1천가구 이상 대단지 분양이 이어지고, 수도권에서는 오피스텔 청약이 예정돼 있습니다. 5일 부동산 전문 리서치업체...",
+      "published_at": "2026-12-05T13:04+09:00",
+      "keywords": [
+        "청약",
+        "분양"
+      ],
+      "relevance": 6,
+      "category": "분양·청약",
+      "summary": [
+        "다음 주 전국 12개 단지 9천666가구 청약 예정",
+        "세종·경북 등 지방에서 1천가구 이상 대단지 분양",
+        "수도권에서는 오피스텔 청약이 진행될 예정"
+      ],
+      "importance": 3,
+      "tags": [
+        "청약",
+        "세종",
+        "오피스텔"
+      ],
+      "why": "",
+      "duplicates": 3,
+      "related": [
+        {
+          "source": "srtimes.kr",
+          "title": "[12월 둘째주 분양동향] 전국 9,666가구 청약…세종·지방 대단지 및 용...",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=219540"
+        },
+        {
+          "source": "worktoday.co.kr",
+          "title": "12월 둘째 주 전국 9666가구 청약 … 세종·부산 등 지방 대단지 주목",
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93249"
+        },
+        {
+          "source": "the-biz.co.kr",
+          "title": "[내집마련 캘린더] 세종·용인에 청약 불 켜진다… 2852가구 출격",
+          "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732849"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "2f4e95f72098",
+      "title": "재건축 ‘다수결의 함정’…상가 소유자 차별 시 ‘부메랑’[똑똑한부...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01886006645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "naver_url": "https://n.news.naver.com/mnews/article/018/0006420662?sid=101",
+      "source": "이데일리",
+      "description": "(사진=연합뉴스) 또 아파트 소유자는 추후 재건축 사업으로 지어지는 아파트를 분양받지만, 상가 소유자는 원칙적으로 상가로 분양받을 수밖에 없다. 상가 소유자 입장에서는 재건축 사업이 진행되는 동안 영업이익에...",
+      "published_at": "2026-12-05T11:02+09:00",
+      "keywords": [
+        "분양",
+        "재건축"
+      ],
+      "relevance": 6,
+      "category": "재건축·개발",
+      "summary": [
+        "재건축 과정의 상가 소유자 차별 문제를 다룸",
+        "아파트 소유자는 재건축 아파트를 분양받음",
+        "상가 소유자는 원칙적으로 상가를 분양받음"
+      ],
+      "importance": 3,
+      "tags": [
+        "재건축",
+        "상가 소유자"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "ae7cffff3a11",
+      "title": "\"앉아서 20억 번다는데\"…50년 된 청약제도 없애자는 이유 [경제학 산책...",
+      "url": "https://www.hankyung.com/article/202611170928i",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005362291?sid=101",
+      "source": "한국경제",
+      "description": "올해 4월 서울 서초구의 한 분양가상한제 단지 청약에서 일부 주택형 당첨자 전원이 84점 만점을 받았다. 만점은 부양가족 6명 이상, 무주택 15년 이상, 청약통장 가입 15년 이상을 모두 채워야 나오는 점수다. 같은 달...",
+      "published_at": "2026-12-05T11:01+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 6,
+      "category": "분양·청약",
+      "summary": [
+        "4월 서초구 분양가상한제 단지에서 청약 만점 등장",
+        "일부 주택형 당첨자 전원이 84점 만점을 기록함",
+        "만점 요건은 부양가족 6명·무주택 및 통장 각 15년 이상"
+      ],
+      "importance": 3,
+      "tags": [
+        "청약가점",
+        "서초구",
+        "분양가상한제"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "81837a708f8d",
+      "title": "아파트 대체재로 팔린 생숙, 오피스텔로 바뀌는 이유",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680500",
+      "naver_url": "https://n.news.naver.com/mnews/article/293/0000094326?sid=101",
+      "source": "bloter.net",
+      "description": "청약통장 없이 분양…실거주는 용도변경부터 생숙은 2012년 장기 체류객을 위한 취사 가능한 숙박시설로 도입됐다. 호실 단위로 분양할 수 있었고 청약·전매 제약이 아파트보다 적어 집값 상승기에 주거 대체재로...",
+      "published_at": "2026-12-05T11:00+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 9,
+      "category": "정책·규제",
+      "summary": [
+        "생활숙박시설은 2012년 취사 가능 숙박시설로 도입됨",
+        "호실별 분양이 가능하고 청약·전매 제약이 적었음",
+        "생활숙박시설의 실거주에는 용도변경이 필요함"
+      ],
+      "importance": 3,
+      "tags": [
+        "생활숙박시설",
+        "오피스텔",
+        "용도변경"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "d27b72ff6d9e",
+      "title": "\"주담대 금리 7% 넘을 수도\"…내년 서울 집값 하락하나",
+      "url": "https://www.newsis.com/view/NISX20261205_0003896925",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014365186?sid=101",
+      "source": "뉴시스",
+      "description": "장인혜 인턴 기자 = 서울 집값이 하락 국면에 들어선 가운데 주택담보대출 금리 상단이 7%를 넘어설 수 있다는 전문가 전망이 나왔다. 지난 4일 유튜브 채널 '경제 읽어주는 남자(김광석TV)'에 출연한 김경민 서울대...",
+      "published_at": "2026-12-05T10:30+09:00",
+      "keywords": [
+        "주택담보대출",
+        "아파트 매매"
+      ],
+      "relevance": 6,
+      "category": "금리·대출",
+      "summary": [
+        "서울 집값이 하락 국면에 들어선 것으로 보도됨",
+        "주담대 금리 상단이 7%를 넘을 수 있다는 전문가 전망",
+        "김경민 서울대 교수가 지난 4일 유튜브 방송에 출연함"
+      ],
+      "importance": 3,
+      "tags": [
+        "주택담보대출",
+        "서울 집값",
+        "금리"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "hansbiz.co.kr",
+          "title": "\"주담대 금리 7% 넘을 수도\"…서울 집값 하락세 이어지나",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890763"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "81a48a62719f",
+      "title": "[부동산 돋보기] 신축 분양가는 시세가 아니다",
+      "url": "https://economychosun.com/site/data/html_dir/2026/11/30/2026113000004.html",
+      "naver_url": "https://economychosun.com/site/data/html_dir/2026/11/30/2026113000004.html",
+      "source": "economychosun.com",
+      "description": "한국부동산원 연령별 아파트 매매가격지수에 따르면, 2025년 9월부터 2026년 9월까지 서울의 준공 5년 이하 아파트는 9.7% 올랐다. 분양가 상승률 4분의 1 수준으로, 두 상승률 차이는 28.3%포인트다. 수도권 5년 이하...",
+      "published_at": "2026-12-05T10:18+09:00",
+      "keywords": [
+        "아파트 매매",
+        "청약",
+        "주택담보대출",
+        "재건축"
+      ],
+      "relevance": 9,
+      "category": "매매·시세",
+      "summary": [
+        "서울 준공 5년 이하 아파트값이 9.7% 상승함",
+        "집계 기간은 2025년 9월부터 2026년 9월까지임",
+        "분양가 상승률과의 격차는 28.3%포인트로 나타남"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울",
+        "신축 아파트",
+        "분양가"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "2ce7a29b5087",
+      "title": "[주간분양] 이주 '고양 한신더휴 퍼스트원' 1순위서 청약 마감",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091571",
+      "naver_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091571",
+      "source": "shinailbo.co.kr",
+      "description": "1순위 청약 마감에 성공했다. 5일 한국부동산원에 따르면 지난달 30일부터 이달 4일까지 전국에서 분양 및 공공지원민간임대 아파트와 오피스텔 12개 단지가 청약홈을 통해 입주자를 모집했다. 분양 아파트 청약...",
+      "published_at": "2026-12-05T09:22+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 11,
+      "category": "분양·청약",
+      "summary": [
+        "고양 한신더휴 퍼스트원이 1순위 청약 마감에 성공함",
+        "지난달 30일부터 이달 4일까지 전국 12개 단지가 모집함",
+        "분양·공공지원민간임대 아파트와 오피스텔이 모집 대상"
+      ],
+      "importance": 3,
+      "tags": [
+        "고양 한신더휴 퍼스트원",
+        "청약홈",
+        "1순위 청약"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "bfcafb9a54df",
+      "title": "아파트 매수 절반 이상이 3040세대⋯초등학교 인접 단지 인기",
+      "url": "https://www.etoday.co.kr/news/view/2656840",
+      "naver_url": "https://www.etoday.co.kr/news/view/2656840",
+      "source": "이투데이",
+      "description": "5일 한국부동산원 통계정보시스템에 따르면 올해 1~9월 전국 아파트 매매거래 43만6294건 중 30·40대의 매입 건수는 23만6575건으로 전체의 54.2%를 차지했다. 어린 자녀를 둔 3040세대는 주택을 선택할 때 학교와의 거리와...",
+      "published_at": "2026-12-05T09:02+09:00",
+      "keywords": [
+        "아파트 매매",
+        "청약",
+        "분양"
+      ],
+      "relevance": 5,
+      "category": "매매·시세",
+      "summary": [
+        "올해 1~9월 전국 아파트 매매거래는 43만6294건",
+        "30·40대 매입은 23만6575건으로 전체의 54.2%",
+        "아파트 매수 주체인 3040세대에 초등학교 인접 단지 인기"
+      ],
+      "importance": 3,
+      "tags": [
+        "3040세대",
+        "아파트 매매",
+        "초등학교"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "shinailbo.co.kr",
+          "title": "주택시장 큰손 3040…'초품아'에 쏠리는 눈",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091254"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "bb8a4ef67fa0",
+      "title": "대출규제에 전세난까지…‘15억 이하’ 소형 아파트로 몰리는 무주택자",
+      "url": "https://www.dailian.co.kr/news/view/1723483/?sc=Naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/119/0003162958?sid=101",
+      "source": "데일리안",
+      "description": "5일 국토교통부 실거래가 공개시스템에 따르면 올해 1월부터 지난달 18일까지 계약된 서울 전용 60~85㎡ 아파트 매매 2만3338건 중 15억원 이하 거래는 75.1%로 집계됐다. 이는 지난해 같은 기간(69.5%)보다 5.6%포인트(p)...",
+      "published_at": "2026-12-05T08:04+09:00",
+      "keywords": [
+        "아파트 매매",
+        "주택담보대출"
+      ],
+      "relevance": 9,
+      "category": "매매·시세",
+      "summary": [
+        "서울 전용 60~85㎡ 아파트 매매 2만3338건 집계",
+        "올해 1월~지난달 18일 계약 중 15억원 이하 75.1%",
+        "15억원 이하 비중은 전년 동기보다 5.6%p 상승함"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울",
+        "15억원 이하",
+        "아파트 매매"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "e918e3263c45",
+      "title": "\"청약 믿은 내가 바보였다\"…무주택자 울린 李 정부 공급 약속",
+      "url": "https://www.sisajournal.com/news/articleView.html?idxno=396163",
+      "naver_url": "https://n.news.naver.com/mnews/article/586/0000143684?sid=101",
+      "source": "시사저널",
+      "description": "공공분양 청약을 통해 서울에 아파트를 마련하겠다는 결심을 줄곧 굳혀왔지만, 더는 내 집 마련을 미룰 수... 광주시와 토지주들이 약 8년 전부터 개발을 추진해온 데다 토지주와 시행자 간 매매계약까지 체결된...",
+      "published_at": "2026-12-05T08:00+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 9,
+      "category": "정책·규제",
+      "summary": [
+        "정부 공급 약속과 무주택자의 공공분양 청약 문제 보도",
+        "광주시와 토지주들이 약 8년 전부터 개발 추진",
+        "토지주와 시행자 간 매매계약까지 체결된 상황"
+      ],
+      "importance": 3,
+      "tags": [
+        "공공분양",
+        "주택공급",
+        "광주시"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "190b829f180d",
+      "title": "강남發 집값 하락…일시적 조정인가, 대세 하락인가[집값 기로①]",
+      "url": "https://www.newsis.com/view/NISX20261204_0003895717",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014365053?sid=101",
+      "source": "뉴시스",
+      "description": "결국 중저가 아파트 시장의 향방은 주택담보대출 이자 등 주택 매입 비용과 전월세 비용의 격차에 따라 달라질 것으로 보인다. 김효선 NH농협은행 부동산수석전문위원은 \"이번 서울 아파트값 하락 전환에는 고가 지역의...",
+      "published_at": "2026-12-05T06:00+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 7,
+      "category": "매매·시세",
+      "summary": [
+        "강남발 집값 하락의 지속 여부를 다룬 보도",
+        "서울 아파트값이 하락 전환한 것으로 보도됨",
+        "중저가 시장은 주택 매입·전월세 비용 격차에 달렸다는 분석"
+      ],
+      "importance": 3,
+      "tags": [
+        "강남",
+        "서울 아파트값",
+        "중저가 아파트"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "ea9c84243525",
+      "title": "'송도 대광로제비앙 모아엘가' 오는 7일부터 청약 접수 나선다",
+      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402268.html",
+      "naver_url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402268.html",
+      "source": "조선일보",
+      "description": "송도 대광로제비앙 모아엘가가 들어서는 송도국제도시 일대는 최근 전세난과 매매가 상승세가 맞물리는 분위기다. KB부동산에 따르면 지난달 인천 아파트 전세가격은 전년 동월 대비 4.10% 올랐고, 전세수급지수는...",
+      "published_at": "2026-12-05T09:02+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 6,
+      "category": "분양·청약",
+      "summary": [
+        "송도 대광로제비앙 모아엘가가 7일 청약 접수 시작",
+        "송도국제도시 일대 전세난과 매매가 상승세가 맞물림",
+        "지난달 인천 아파트 전셋값이 전년 대비 4.10% 상승"
+      ],
+      "importance": 2,
+      "tags": [
+        "송도 대광로제비앙 모아엘가",
+        "송도국제도시",
+        "청약"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    }
+  ],
+  "usage": {
+    "model": "gpt-6.1-sol",
+    "calls": 6,
+    "errors": 0,
+    "input_tokens": 13871,
+    "cached_tokens": 0,
+    "output_tokens": 4820,
+    "reasoning_tokens": 178,
+    "cost_usd": 0.0759,
+    "cost_krw": 106
+  }
+}
