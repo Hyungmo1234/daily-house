@@ -1,0 +1,997 @@
+{
+  "date": "2026-12-14",
+  "date_label": "2026년 12월 14일 (월)",
+  "generated_at": "2026-12-14T14:00+09:00",
+  "keywords_searched": [
+    "부동산",
+    "아파트 매매",
+    "전세",
+    "청약",
+    "주택담보대출",
+    "분양",
+    "재건축"
+  ],
+  "overview": "부동산 불법행위 감독 강화가 예고된 가운데, 토지거래허가구역 재지정 검토로 전월세 시장 부담 우려도 나옵니다. 서울에서는 6억~9억원 미만 아파트 거래 비중이 커졌고, 기존 대출자의 금리 상승 부담도 점검할 시점입니다.",
+  "keywords": [
+    "부정청약",
+    "부동산감독원",
+    "재건축",
+    "재개발",
+    "아파트값",
+    "전월세",
+    "주택담보대출",
+    "청약"
+  ],
+  "headline_ids": [
+    "7a5acf4e1d92",
+    "385b13b66f12",
+    "2cac1e3175ca"
+  ],
+  "categories": {
+    "정책·규제": 3,
+    "매매·시세": 7,
+    "금리·대출": 2,
+    "재건축·개발": 5,
+    "분양·청약": 5,
+    "전월세": 1,
+    "기타": 1
+  },
+  "raw_count": 159,
+  "articles": [
+    {
+      "id": "7a5acf4e1d92",
+      "title": "靑 \"부동산감독원 조속히 설치…조사·수사 범위, 국토부 10배로 확대\"",
+      "url": "https://www.mt.co.kr/politics/2026/12/14/2026121412422072903",
+      "naver_url": "https://n.news.naver.com/mnews/article/008/0005454928?sid=100",
+      "source": "머니투데이",
+      "description": "김 대변인은 \"최근 확인된 부정청약 의심 사례 354건 등 부동산 공급 질서를 어지럽히는 행위에 대해서도 신속하게 수사해 법에 따라 엄단하겠다\"며 \"지난 11월부터 진행 중인 '부동산범죄 3차 특별단속'도 더욱 철저하게...",
+      "published_at": "2026-12-14T12:58+09:00",
+      "keywords": [
+        "청약",
+        "아파트 매매",
+        "부동산",
+        "전세"
+      ],
+      "relevance": 5,
+      "category": "정책·규제",
+      "summary": [
+        "청와대가 부동산감독원을 조속히 설치하겠다고 밝힘",
+        "조사·수사 범위를 국토부의 10배로 확대하겠다고 밝힘",
+        "부정청약 의심 사례 354건 등 공급 질서 교란행위 엄단 방침"
+      ],
+      "importance": 5,
+      "tags": [
+        "부동산감독원",
+        "부정청약",
+        "특별단속"
+      ],
+      "why": "청약 실수요자와 투자자는 부동산 불법행위 단속 강화에 주목해야 합니다. 정부는 감독원 설치를 서두르고 조사·수사 범위를 국토부의 10배로 넓힐 방침입니다.",
+      "duplicates": 8,
+      "related": [
+        {
+          "source": "pinpointnews.co.kr",
+          "title": "李대통령 \"부동산 투기 이익 이상 환수\"…감독원 설치 속도",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513803"
+        },
+        {
+          "source": "디지털타임스",
+          "title": "靑 “부동산감독원 조속히 설치…부정청약도 법 따라 엄벌”",
+          "url": "https://www.dt.co.kr/article/12100481?ref=naver"
+        },
+        {
+          "source": "뉴시스",
+          "title": "李 불법투기 엄단 예고…부동산감독원은 왜 늦어지나",
+          "url": "https://www.newsis.com/view/NISX20261214_0003907751"
+        },
+        {
+          "source": "ikbc.co.kr",
+          "title": "靑 \"부동산감독원 조속 설치…형사처벌·세금 추징·과징금 총동원\"",
+          "url": "https://www.ikbc.co.kr/article/view/kbc202612140032"
+        },
+        {
+          "source": "efnews.co.kr",
+          "title": "靑 \"부동산감독원 조속 설치…형사 처벌·세금 추징·과징금 부과 등 총...",
+          "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134768"
+        },
+        {
+          "source": "viewsnnews.com",
+          "title": "靑 \"부동산감독원 조속 설치…처벌·추징·과징금 등 총동원\"",
+          "url": "https://www.viewsnnews.com/article?q=240358"
+        },
+        {
+          "source": "taxtimes.co.kr",
+          "title": "靑 \"부동산 불법행위 전담 '부동산감독원' 조속 설치\"",
+          "url": "https://www.taxtimes.co.kr/news/article.html?no=278242"
+        },
+        {
+          "source": "jeonmae.co.kr",
+          "title": "靑 \"부동산감독원 조속 설치…불법행위 모든 수단 동원해 엄단\"",
+          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322216"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "2cac1e3175ca",
+      "title": "서울 아파트 6억∼9억원 거래 비중 확대…노원구가 절반",
+      "url": "https://biz.sbs.co.kr/article_hub/20000352593?division=NAVER",
+      "naver_url": "https://n.news.naver.com/mnews/article/374/0000549213?sid=101",
+      "source": "SBS",
+      "description": "14일 부동산 플랫폼 직방이 국토교통부 실거래가를 분석한 결과 이달 9일 조회 기준으로 11월 서울의 6억원 이상∼9억원 미만 아파트 거래는 전체의 25.7%로 집계됐습니다. 해당 가격대 비중은 8월 27.5%에서 두 달 연속...",
+      "published_at": "2026-12-14T13:38+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매"
+      ],
+      "relevance": 4,
+      "category": "매매·시세",
+      "summary": [
+        "직방이 국토교통부 실거래가를 분석한 결과를 공개함",
+        "11월 서울 6억원 이상·9억원 미만 아파트 거래 비중 25.7%",
+        "해당 가격대 서울 아파트 거래에서 노원구가 절반을 차지함"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울 아파트",
+        "노원구",
+        "거래 비중"
+      ],
+      "why": "서울에서 6억~9억원 미만 아파트를 찾는 실수요자가 참고할 거래 흐름입니다. 11월 해당 가격대 거래 비중은 25.7%였고, 그중 노원구가 절반을 차지했습니다.",
+      "duplicates": 5,
+      "related": [
+        {
+          "source": "매일경제",
+          "title": "11월 서울 아파트, 6억~9억 원 거래 비중 25.7%",
+          "url": "https://www.mk.co.kr/article/12233531"
+        },
+        {
+          "source": "hansbiz.co.kr",
+          "title": "엇갈린 서울 집값…6억~9억대 뛰고 20억 이상 하락",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893731"
+        },
+        {
+          "source": "queen.co.kr",
+          "title": "'6억~9억' 거래 아파트값 20% 뛰었는데 … 20억 이상은 1.9% 하락",
+          "url": "http://www.queen.co.kr/news/articleView.html?idxno=467893"
+        },
+        {
+          "source": "매일일보",
+          "title": "서울 아파트 6억~9억 거래 비중 25.7%…1년새 20.8%↑",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2030631"
+        },
+        {
+          "source": "naeil.com",
+          "title": "서울 아파트 중저가 오르고, 고가는 내리고",
+          "url": "https://www.naeil.com/news/read/612280?ref=naver"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "385b13b66f12",
+      "title": "5년전 받은 주담대 금리 1%P 오른다",
+      "url": "https://biz.heraldcorp.com/article/10968617?ref=naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/016/0002736629?sid=101",
+      "source": "헤럴드경제",
+      "description": "직장인 김 과장은 코로나19 사태가 한창이던 2021년 12월 내 집 마련을 위해 A은행에서 연 4.31%의 금리로 5억원의 주택담보대출(주담대)을 받았다. 30년 만기로 매달 약 248만원의 원리금을 갚아온 김 과장. 가뜩이나...",
+      "published_at": "2026-12-14T11:18+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 4,
+      "category": "금리·대출",
+      "summary": [
+        "5년 전 받은 주택담보대출 금리가 1%포인트 상승",
+        "김 과장은 2021년 12월 연 4.31%로 5억원 대출",
+        "30년 만기로 매달 약 248만원의 원리금을 상환함"
+      ],
+      "importance": 3,
+      "tags": [
+        "주택담보대출",
+        "대출금리"
+      ],
+      "why": "5년 전 주택담보대출을 받은 실수요자는 금리 상승에 따른 상환 부담을 점검할 때입니다. 금리가 1%포인트 오르는 만큼 대출 조건과 월 지출을 다시 살펴야 합니다.",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "6d5ce1a4c0eb",
+      "title": "경찰, '부정청약' 집중 수사…1호 '집중 수사과제' 지정",
+      "url": "https://www.dailian.co.kr/news/view/1727024/?sc=Naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/119/0003166144?sid=102",
+      "source": "데일리안",
+      "description": "국토부는 국무조정실 부동산감독추진단과 합동점검에서 적발한 의심 사례 354건 중 일부를 이번에 경찰에... 경찰은 지난달부터 1년간 집값 담합, 허위 실거래가 띄우기, 전세 사기 등 부동산 10대 불법행위를 대상으로...",
+      "published_at": "2026-12-14T13:58+09:00",
+      "keywords": [
+        "부동산",
+        "전세",
+        "청약",
+        "아파트 매매",
+        "분양"
+      ],
+      "relevance": 6,
+      "category": "정책·규제",
+      "summary": [
+        "경찰이 부정청약을 1호 집중 수사과제로 지정함",
+        "국토부가 합동점검 의심 사례 354건 중 일부를 경찰에 전달함",
+        "경찰은 지난달부터 1년간 부동산 10대 불법행위를 수사함"
+      ],
+      "importance": 4,
+      "tags": [
+        "부정청약",
+        "경찰",
+        "부동산 불법행위"
+      ],
+      "why": "",
+      "duplicates": 9,
+      "related": [
+        {
+          "source": "파이낸셜뉴스",
+          "title": "'내 집 마련' 기회 빼앗는 부정청약…경찰, 1호 집중 수사과제 지정",
+          "url": "https://www.fnnews.com/news/202612140925517014"
+        },
+        {
+          "source": "mediafine.co.kr",
+          "title": "경찰, 부정청약 117건 집중 수사-위장전입만 114건",
+          "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=96925"
+        },
+        {
+          "source": "TV조선",
+          "title": "아이 낳고 같이 살면서 혼인신고 안 했다…경찰, '위장미혼' 부정청약 ...",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490132.html"
+        },
+        {
+          "source": "서울신문",
+          "title": "청약 앞두고 세 식구가 다섯 식구로… 경찰, 부정청약 집중수사",
+          "url": "https://www.seoul.co.kr/news/society/2026/12/14/20261214500054?wlog_tag3=naver"
+        },
+        {
+          "source": "이데일리",
+          "title": "장애인 지위까지 양도받아…경찰, '부정청약' 집중수사 나선다",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02292726645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        },
+        {
+          "source": "KBS",
+          "title": "‘내 집 마련’ 기회 가로챈 부정청약…경찰, 내년 4월까지 ‘집중 수사...",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737969&ref=A"
+        },
+        {
+          "source": "SBS",
+          "title": "경찰, '내집마련' 기회 가로챈 부정청약 4개월 집중수사",
+          "url": "https://biz.sbs.co.kr/article_hub/20000352580?division=NAVER"
+        },
+        {
+          "source": "SBS",
+          "title": "경찰, '위장미혼·위장전입 등' 부정청약 집중수사",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891861&plink=ORI&cooper=NAVER"
+        },
+        {
+          "source": "gukjenews.com",
+          "title": "경찰, 부정청약 117건 4개월 집중수사…위장전입 114건",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781150"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "d6395b931be3",
+      "title": "서울 주택 매매 절반 육박한 비아파트…아파트 거래는 반토막",
+      "url": "https://www.news1.kr/realestate/general/6385962",
+      "naver_url": "https://n.news.naver.com/mnews/article/421/0009343651?sid=101",
+      "source": "뉴스1",
+      "description": "주거용 부동산의 유형별 가격 차이도 뚜렷했다. KB부동산에 따르면 지난 10월 서울 아파트 평균 매매가격은 16억 3546만 원이다. 주거용 대체재로 꼽히는 오피스텔(3억 1125만 원)의 5.3배에 달하는 금액이다. 연립주택...",
+      "published_at": "2026-12-14T13:52+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매",
+        "전세"
+      ],
+      "relevance": 7,
+      "category": "매매·시세",
+      "summary": [
+        "서울 주택 매매에서 비아파트 비중 절반 육박",
+        "지난 10월 서울 아파트 평균 매매가 16억 3546만원",
+        "서울 아파트 평균 매매가는 오피스텔의 5.3배 수준"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울",
+        "비아파트",
+        "매매가격"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "235f84408ebc",
+      "title": "정부, 토허구역 ‘재지정 유력’ 검토…전월세 시장 부담 우려도",
+      "url": "https://www.hani.co.kr/arti/economy/property/1291894.html",
+      "naver_url": "https://n.news.naver.com/mnews/article/028/0002836750?sid=101",
+      "source": "한겨레",
+      "description": "실제 한국부동산원 주간 동향을 보면 서울 강남·서초·송파구 등 강남권 아파트값은 넉달 이상 하락세가... 한국부동산원 조사 기준으로 올해(12월 첫째주 누적 기준) 들어 수도권 토허구역 내에서 아파트값이 하락한...",
+      "published_at": "2026-12-14T13:40+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매",
+        "전세"
+      ],
+      "relevance": 8,
+      "category": "정책·규제",
+      "summary": [
+        "정부가 토허구역 재지정이 유력한 방안을 검토함",
+        "토허구역 재지정에 전월세 시장 부담 우려도 제기됨",
+        "한국부동산원 동향에서 강남권 아파트값 넉달 이상 하락"
+      ],
+      "importance": 4,
+      "tags": [
+        "토지거래허가구역",
+        "강남권",
+        "전월세"
+      ],
+      "why": "",
+      "duplicates": 3,
+      "related": [
+        {
+          "source": "pinpointnews.co.kr",
+          "title": "\"풀자니 집값 불안, 묶자니 전세난\"…서울 토허구역 운명 연내 결판",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513828"
+        },
+        {
+          "source": "newscj.com",
+          "title": "토허구역 1년 연장 유력… 강남 빼고 집값 올랐다",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3457220"
+        },
+        {
+          "source": "문화일보",
+          "title": "서울·경기 12곳 토허구역 1년 연장 유력",
+          "url": "https://www.munhwa.com/article/11638523?ref=naver"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "1bc8830f105e",
+      "title": "강남에 아파트 있어도 못 버틴다?…결국 집 내놓는 은퇴자들 [시장톡]",
+      "url": "https://www.hankyung.com/article/2026121008536",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005365387?sid=101",
+      "source": "한국경제",
+      "description": "14일 한국부동산원에 따르면 12월 첫째 주(7일) 기준 서울 아파트 매매가격은 0.05% 내려 전주(-0.01%)보다 낙폭이 커졌습니다. 송파구(-0.58%)와 강남구(-0.38%)의 하락 폭이 확대됐고 서초구(-0.23%)도 내림세를 이어갔습니다....",
+      "published_at": "2026-12-14T13:31+09:00",
+      "keywords": [
+        "아파트 매매",
+        "주택담보대출"
+      ],
+      "relevance": 5,
+      "category": "매매·시세",
+      "summary": [
+        "12월 첫째 주 서울 아파트 매매가격 0.05% 하락",
+        "송파구 0.58%·강남구 0.38% 하락하며 낙폭 확대",
+        "서초구도 0.23% 하락하며 내림세 지속"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울 아파트",
+        "강남구",
+        "매매가격"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "cfa61fe77fd5",
+      "title": "지방 집값도 '오르는 곳만 오른다'…충북·대전·전북 등 오름세",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030544",
+      "naver_url": "https://www.m-i.kr/news/articleView.html?idxno=2030544",
+      "source": "매일일보",
+      "description": "14일 한국부동산원의 '주간 아파트 매매가격지수' 자료에 따르면 12월 첫째 주(7일 기준) 비수도권 13개 시도 가운데 8개 지역이 하락세를 보였다. 제주(-0.05%), 경북(-0.04%), 부산(-0.03%), 대구(-0.02%), 충남(-0.02%), 전남광주...",
+      "published_at": "2026-12-14T13:14+09:00",
+      "keywords": [
+        "아파트 매매",
+        "청약",
+        "분양"
+      ],
+      "relevance": 6,
+      "category": "매매·시세",
+      "summary": [
+        "12월 첫째 주 비수도권 13개 시도 중 8곳이 하락세를 보임",
+        "충북·대전·전북 등에서는 아파트값 오름세가 나타남",
+        "제주 0.05%·경북 0.04%·부산 0.03% 하락함"
+      ],
+      "importance": 4,
+      "tags": [
+        "비수도권",
+        "아파트값",
+        "한국부동산원"
+      ],
+      "why": "",
+      "duplicates": 2,
+      "related": [
+        {
+          "source": "worktoday.co.kr",
+          "title": "지방 부동산 시장도 '양극화' … 산업·교통 인프라 갖춘 지역은 상승세...",
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93759"
+        },
+        {
+          "source": "gpkorea.com",
+          "title": "지방 아파트값 양극화 뚜렷…충북 32주·전북 67주 연속 상승",
+          "url": "https://www.gpkorea.com/news/articleView.html?idxno=149594"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "3ea4d430690a",
+      "title": "서울만 들썩이는 줄 알았는데…50주 연속 집값 오르는 동네",
+      "url": "https://www.hankyung.com/article/202612148291i",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005365370?sid=101",
+      "source": "한국경제",
+      "description": "14일 한국부동산원의 주간 아파트 매매가격지수에 따르면 이달 첫째 주(7일 기준) 비수도권 13개 시도 가운데 8곳의 아파트값이 하락했다. 제주(-0.05%), 경북(-0.04%), 부산(-0.03%), 대구(-0.02%), 충남(-0.02%), 전남광주(-0.02...",
+      "published_at": "2026-12-14T12:07+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 6,
+      "category": "매매·시세",
+      "summary": [
+        "7일 기준 비수도권 13개 시도 중 8곳 아파트값 하락",
+        "제주 0.05%, 경북 0.04% 아파트값 하락",
+        "부산 0.03%, 대구·충남 각각 0.02% 하락"
+      ],
+      "importance": 4,
+      "tags": [
+        "비수도권",
+        "아파트값",
+        "한국부동산원"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "e4a8950f6e09",
+      "title": "전남광주 집값 3주·전셋값 6주째 뒷걸음…광주 입주전망 26.7p 급락",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000093078",
+      "naver_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000093078",
+      "source": "jnilbo.com",
+      "description": "주택담보대출 금리가 14년 만에 최고 수준으로 오른 데다 기준금리 추가 인상 전망까지 번진 영향이다. 11월 광주·전라권 아파트 입주율은 55.5%로 전월(53.7%)보다 1.8%포인트 올랐다. 전국 입주율이 61.7%로 3.3%포인트...",
+      "published_at": "2026-12-14T10:53+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 7,
+      "category": "매매·시세",
+      "summary": [
+        "전남광주 집값은 3주, 전셋값은 6주 연속 하락함",
+        "광주 입주전망은 26.7포인트 급락함",
+        "11월 광주·전라권 입주율은 55.5%로 상승함"
+      ],
+      "importance": 4,
+      "tags": [
+        "전남광주",
+        "집값",
+        "입주전망"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "65cb3ebd0fef",
+      "title": "대우건설, 목동8단지·신월시영 재건축 시공사 선정",
+      "url": "https://www.news1.kr/realestate/general/6386010",
+      "naver_url": "https://n.news.naver.com/mnews/article/421/0009343658?sid=101",
+      "source": "뉴스1",
+      "description": "신월시영아파트 재건축사업 시공권을 동시에 확보했다. 주말에만 2조 원이 넘는 도시정비사업 수주 실적을 올리며 서울 서남권 정비사업 시장에서 입지를 강화했다. 14일 업계에 따르면 대우건설은 목동8단지 재건축...",
+      "published_at": "2026-12-14T13:56+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 4,
+      "category": "재건축·개발",
+      "summary": [
+        "대우건설이 목동8단지 재건축 시공사로 선정됨",
+        "신월시영아파트 재건축사업 시공권도 동시에 확보함",
+        "주말에만 2조원이 넘는 도시정비사업 수주 실적을 기록함"
+      ],
+      "importance": 3,
+      "tags": [
+        "대우건설",
+        "목동8단지",
+        "신월시영"
+      ],
+      "why": "",
+      "duplicates": 5,
+      "related": [
+        {
+          "source": "이데일리",
+          "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2.4조 규모",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02509206645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        },
+        {
+          "source": "inthenews.co.kr",
+          "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조4350억원",
+          "url": "https://www.inthenews.co.kr/news/article.html?no=95894"
+        },
+        {
+          "source": "updownnews.co.kr",
+          "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조 규모 시공권 확...",
+          "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=320019"
+        },
+        {
+          "source": "businesskorea.co.kr",
+          "title": "\"목동8단지·신월시영 선택은 대우건설\"...압도적 지지로 시공권 획득",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283649"
+        },
+        {
+          "source": "getnews.co.kr",
+          "title": "정비사업 수주 역대 최고 기록 경신... 대우건설, 목동8단지·신월시영...",
+          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890621"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "629e0a6dffaa",
+      "title": "SH 공공관리 첫 결실...쌍문동 모아타운 2-5구역 조합 출범",
+      "url": "https://www.fnnews.com/news/202612141343594224",
+      "naver_url": "https://n.news.naver.com/mnews/article/014/0005618780?sid=101",
+      "source": "파이낸셜뉴스",
+      "description": "정비사업이 완료되면 2-5구역은 기존 206가구에서 140가구 늘어난 총 346가구(분양 271가구·임대 75가구) 규모의 주거단지로 조성된다. 조합은 내년 1월 조합설립인가를 목표로 후속 절차를 밟을 계획이다. 조합 설립 이후...",
+      "published_at": "2026-12-14T13:46+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 3,
+      "category": "재건축·개발",
+      "summary": [
+        "SH 공공관리 쌍문동 모아타운 2-5구역 조합 출범",
+        "정비 후 기존 206가구에서 총 346가구로 확대",
+        "조합은 내년 1월 조합설립인가 목표로 후속 절차 추진"
+      ],
+      "importance": 3,
+      "tags": [
+        "쌍문동",
+        "모아타운",
+        "SH"
+      ],
+      "why": "",
+      "duplicates": 3,
+      "related": [
+        {
+          "source": "뉴시스",
+          "title": "SH 공공관리 첫 결실…쌍문동 모아타운 조합설립 눈앞",
+          "url": "https://www.newsis.com/view/NISX20261214_0003907737"
+        },
+        {
+          "source": "ziksir.com",
+          "title": "SH, 공공관리 첫 성과···쌍문동 모아타운 2-5구역 조합 출범",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=156871"
+        },
+        {
+          "source": "lawissue.co.kr",
+          "title": "SH 참여 쌍문동 모아타운 2-5구역, 조합설립 창립총회 개최",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612141329322426204ead0791_12"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "a496a172a3be",
+      "title": "삼전·닉스 직원들의 아파트 매수, 관망세로 돌아선 이유",
+      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/14/2026121401396.html",
+      "naver_url": "https://realty.chosun.com/site/data/html_dir/2026/12/14/2026121401396.html",
+      "source": "조선일보",
+      "description": "한 네티즌은 “올해 저연차 무주택자들은 이미 영끌해서 집을 많이 샀다”며 “기존에 집을 보유한 1주택자들은 2027년에 성과급을 받더라도 기존 주택담보대출을 갚는 데 쓸 가능성이 크다”고 했다. 또 다른 네티즌은...",
+      "published_at": "2026-12-14T13:36+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 5,
+      "category": "매매·시세",
+      "summary": [
+        "삼전·닉스 직원들의 아파트 매수 관망세 조명",
+        "한 네티즌, 올해 저연차 무주택자 매수 많았다고 언급",
+        "기존 1주택자의 성과급 대출 상환 가능성도 언급"
+      ],
+      "importance": 3,
+      "tags": [
+        "아파트 매수",
+        "관망세",
+        "주택담보대출"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "be0a9b6104a1",
+      "title": "도시철도 도보권 아파트 공급…지방 청약서 ‘역세권’ 인기",
+      "url": "https://www.fnnews.com/news/202612141315187910",
+      "naver_url": "https://n.news.naver.com/mnews/article/014/0005618773?sid=101",
+      "source": "파이낸셜뉴스",
+      "description": "지방 광역시에서 도시철도역을 걸어서 이용할 수 있는 아파트의 청약 사례가 이어지고 있다. 올해 대구와... 한국부동산원 청약홈에 따르면 지난 4월 대구 수성구에서 공급된 ‘범어역 파크드림 디아르’는 일반공급...",
+      "published_at": "2026-12-14T13:35+09:00",
+      "keywords": [
+        "청약",
+        "분양",
+        "재건축"
+      ],
+      "relevance": 8,
+      "category": "분양·청약",
+      "summary": [
+        "지방 광역시 도시철도 도보권 아파트 청약 사례 지속",
+        "지방 청약 시장에서 역세권 아파트 인기",
+        "지난 4월 대구 수성구 범어역 파크드림 디아르 공급"
+      ],
+      "importance": 3,
+      "tags": [
+        "역세권",
+        "지방 청약",
+        "범어역 파크드림 디아르"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "706dbda76380",
+      "title": "LH·고흥군, 첫 모듈러 '주거·돌봄 일체형' 고령자복지주택 공급",
+      "url": "https://www.newsis.com/view/NISX20261214_0003907830",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014381702?sid=102",
+      "source": "뉴시스",
+      "description": "청약은 18일부터 23일까지 LH청약플러스 온라인으로 접수하며, 23일에는 고흥군청 내 '스페이스 고흥' 1층에서 현장 접수도 병행한다. 당첨자 발표는 내년 1월 5일이다.",
+      "published_at": "2026-12-14T13:28+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 5,
+      "category": "분양·청약",
+      "summary": [
+        "LH·고흥군, 첫 모듈러 고령자복지주택 공급",
+        "청약은 18~23일 LH청약플러스에서 온라인 접수",
+        "23일 현장 접수 병행, 내년 1월 5일 당첨자 발표"
+      ],
+      "importance": 3,
+      "tags": [
+        "고흥군",
+        "고령자복지주택",
+        "모듈러"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "1352ca16945d",
+      "title": "강남 분상제 소형 아파트에서도 필요 자금 '천차만별'",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030637",
+      "naver_url": "https://www.m-i.kr/news/articleView.html?idxno=2030637",
+      "source": "매일일보",
+      "description": "대출 한도가 큰 15억원 이하 소형으로 수요가 몰리면서 부동산R114 기준 서울 전용 60㎡ 이하 아파트의 3.3㎡(평)당 평균 매매가는 지난해 10월 4398만원에서 지난달 5088만원으로 15.7% 올랐다. 강남권 분상제 단지의...",
+      "published_at": "2026-12-14T13:24+09:00",
+      "keywords": [
+        "아파트 매매",
+        "청약",
+        "주택담보대출",
+        "분양"
+      ],
+      "relevance": 8,
+      "category": "분양·청약",
+      "summary": [
+        "강남 분상제 소형 아파트에서도 필요 자금 차이가 나타남",
+        "대출 한도가 큰 15억원 이하 소형 아파트로 수요가 몰림",
+        "서울 전용 60㎡ 이하 평당 매매가가 5088만원으로 15.7% 상승함"
+      ],
+      "importance": 3,
+      "tags": [
+        "분양가상한제",
+        "소형 아파트",
+        "강남"
+      ],
+      "why": "",
+      "duplicates": 2,
+      "related": [
+        {
+          "source": "gpkorea.com",
+          "title": "강남권 소형 아파트도 현금 문턱 높아져…분양가 따라 자금 부담 '천차...",
+          "url": "https://www.gpkorea.com/news/articleView.html?idxno=149595"
+        },
+        {
+          "source": "lawissue.co.kr",
+          "title": "강남권 분상제 소형 아파트도 분양가 따라 자금 부담 5배 차이",
+          "url": "https://www.lawissue.co.kr/view.php?ud=2026121411485997867191f6c6e_12"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "c78b2c02f909",
+      "title": "“집주인이 들어온다더니, 1년 뒤 전세”…전 세입자에 3천만원 배상해...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02361606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "naver_url": "https://n.news.naver.com/mnews/article/018/0006424942?sid=102",
+      "source": "이데일리",
+      "description": "2022년 말 전세사기 문제가 커지면서 6명의 세입자가 한꺼번에 보증금을 돌려 달라고 한 것은 예측할 수 없었던 사정이라고 보았다. 세를 놓지 못하게 하면 임대인은 양도소득세를 내고 집을 팔아야 하는데, 이는 재산권...",
+      "published_at": "2026-12-14T12:32+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 4,
+      "category": "전월세",
+      "summary": [
+        "실거주 이유로 퇴거 후 1년 뒤 전세 놓은 배상 사례",
+        "전 세입자에게 3천만원 배상하는 사례 소개",
+        "세입자 6명의 동시 보증금 반환 요구는 예측 불가로 판단"
+      ],
+      "importance": 3,
+      "tags": [
+        "실거주",
+        "전세",
+        "손해배상"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "1a58dbfc4423",
+      "title": "대치미도아파트, 창립총회 개최… 재건축 본격 추진",
+      "url": "https://www.arunews.com/news/articleView.html?idxno=70691",
+      "naver_url": "https://www.arunews.com/news/articleView.html?idxno=70691",
+      "source": "arunews.com",
+      "description": "도시정비법 시행령에 따라 상가를 공급하지 않거나, 상가를 공급 받고도 종전자산이 남는 등의 경우에는 주택을 분양 받을 수 있도록 한 것이다. 이때 주택공급 기준은 분양주택의 최소분양단위 추산액의 10% 이상으로...",
+      "published_at": "2026-12-14T12:26+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 8,
+      "category": "재건축·개발",
+      "summary": [
+        "대치미도아파트, 창립총회 열고 재건축 본격 추진",
+        "상가 미공급 등의 경우 주택 분양 가능하도록 규정",
+        "주택공급 기준은 최소분양단위 추산액의 10% 이상"
+      ],
+      "importance": 3,
+      "tags": [
+        "대치미도아파트",
+        "재건축",
+        "창립총회"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "946bd03a26ef",
+      "title": "\"단열 성능 10% 높이고 두께 10% 줄였다\" LX하우시스 단열재 프리미엄",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02482966645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "naver_url": "https://n.news.naver.com/mnews/article/018/0006424967?sid=101",
+      "source": "이데일리",
+      "description": "LX하우시스 관계자는 “이번 고성능 신제품으로 건축물의 에너지 효율 향상과 공간 활용성 증대에 기여할 수 있도록 재개발·재건축 등 조합 중심 정비사업 시장을 비롯한 다양한 건축 시장에 적극 공급해 나갈 계획”...",
+      "published_at": "2026-12-14T13:49+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 2,
+      "category": "기타",
+      "summary": [
+        "LX하우시스, 단열 성능 10% 높인 단열재 소개",
+        "단열재 두께는 10% 줄인 고성능 신제품",
+        "재개발·재건축 등 조합 중심 정비사업 시장 공급 계획"
+      ],
+      "importance": 2,
+      "tags": [
+        "LX하우시스",
+        "단열재",
+        "정비사업"
+      ],
+      "why": "",
+      "duplicates": 2,
+      "related": [
+        {
+          "source": "thebigdata.co.kr",
+          "title": "LX하우시스, 두께 줄인 고성능 PF단열재 출시...11월 '단열재' 관심도↑",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612141137025051d0a8833aad_23"
+        },
+        {
+          "source": "arunews.com",
+          "title": "LX하우시스, 단열성능 높인 PF단열재 출시",
+          "url": "https://www.arunews.com/news/articleView.html?idxno=70721"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "bec916d03924",
+      "title": "대신자산신탁, 문래두산아파트 재건축사업 맞손...11월 '재건축' 관심도...",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612141139551337d0a8833aad_23",
+      "naver_url": "https://www.thebigdata.co.kr/view.php?ud=202612141139551337d0a8833aad_23",
+      "source": "thebigdata.co.kr",
+      "description": "같은 기간 '대신증권 재건축' 포스팅의 유의미한 핫(HOT) 연관어 10개는 '집값', '지방', '바탕', '알파벳', '부동산 정책', '대출규제', '소득', '공제', '담보', '하반기' 순이었고, 긍정 평가어 TOP10의 상위는 '좋다', '가깝다...",
+      "published_at": "2026-12-14T13:48+09:00",
+      "keywords": [
+        "부동산",
+        "재건축"
+      ],
+      "relevance": 6,
+      "category": "재건축·개발",
+      "summary": [
+        "대신자산신탁, 문래두산아파트 재건축사업 협력",
+        "대신증권 재건축 포스팅의 연관어 10개 소개",
+        "주요 연관어에 집값·지방·부동산 정책 포함"
+      ],
+      "importance": 2,
+      "tags": [
+        "대신자산신탁",
+        "문래두산아파트",
+        "재건축"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "joongangenews.com",
+          "title": "대신자산신탁, 신속통합기획 재건축에 힘 보탠다",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=570935"
+        }
+      ],
+      "source_known": false
+    },
+    {
+      "id": "b69995842a7e",
+      "title": "두산건설, 천호8구역 재개발사업 수주…2026년 도시정비사업 시공자 선...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030636",
+      "naver_url": "https://www.m-i.kr/news/articleView.html?idxno=2030636",
+      "source": "매일일보",
+      "description": "재개발·재건축과 가로주택정비사업 등 다양한 유형의 사업을 수주하고, 공공 재개발과 도심 공공주택 복합사업에서도 시공권을 확보했다. 특히 도심 공공주택 복합사업의 경우 방학역 인근·쌍문역 인근·원미사거리...",
+      "published_at": "2026-12-14T13:30+09:00",
+      "keywords": [
+        "재건축",
+        "분양"
+      ],
+      "relevance": 6,
+      "category": "재건축·개발",
+      "summary": [
+        "두산건설이 천호8구역 재개발사업을 수주함",
+        "재개발·재건축과 가로주택정비사업 등 다양한 사업을 수주함",
+        "공공 재개발과 도심 공공주택 복합사업 시공권도 확보함"
+      ],
+      "importance": 2,
+      "tags": [
+        "두산건설",
+        "천호8구역",
+        "도시정비사업"
+      ],
+      "why": "",
+      "duplicates": 3,
+      "related": [
+        {
+          "source": "autodaily.co.kr",
+          "title": "두산건설, 천호8구역 수주로 도시정비 6조 돌파⋯천호대로 마천루 대열...",
+          "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603002"
+        },
+        {
+          "source": "에너지경제",
+          "title": "두산건설, 천호8구역 재개발 수주…연간 수주액 6조원 돌파 ‘창사 이래...",
+          "url": "https://www.ekn.kr/web/view.php?key=20261214026502833"
+        },
+        {
+          "source": "mediapen.com",
+          "title": "중견사 반란…두산건설, '틈새 공략'으로 정비 수주 6조 넘었다",
+          "url": "https://www.mediapen.com/news/view/1144566"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "93720dc7ca37",
+      "title": "“정당계약 첫날, 아침부터 북적”… ‘구미 파크원데시앙’, 견본주택...",
+      "url": "https://view.asiae.co.kr/article/2026121413184082033",
+      "naver_url": "https://n.news.naver.com/mnews/article/277/0005855992?sid=101",
+      "source": "아시아경제",
+      "description": "한국부동산원청약홈에 따르면 '구미 파크원데시앙'은 4분기 현재 대구·경북에서 분양한 일반공급 1,000가구 이상 대단지 가운데서도 1순위 접수 건수가 가장 많았고, 1순위 접수의 약 95%가 구미 거주자일 만큼 지역...",
+      "published_at": "2026-12-14T13:18+09:00",
+      "keywords": [
+        "청약",
+        "분양"
+      ],
+      "relevance": 6,
+      "category": "분양·청약",
+      "summary": [
+        "구미 파크원데시앙 정당계약 첫날 견본주택 북적",
+        "4분기 현재 대구·경북 일반공급 천가구 이상 중 1순위 최다",
+        "1순위 접수 중 구미 거주자 비중 약 95%"
+      ],
+      "importance": 2,
+      "tags": [
+        "구미 파크원데시앙",
+        "정당계약",
+        "청약"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "1b41e7ccef45",
+      "title": "주택담보대출받기 전부터 시작되는 금융소비자의 고민… 금리보다 어려...",
+      "url": "https://www.joongang.co.kr/article/25487267",
+      "naver_url": "https://n.news.naver.com/mnews/article/353/0000057621?sid=102",
+      "source": "중앙일보",
+      "description": "주택담보대출을 알아보는 금융소비자들의 고민이 단순히 낮은 금리를 찾는 것에서 다양한 대출조건을 비교하는 방향으로 확대되고 있다. 금융사별로 금리뿐 아니라 대출한도, 상환방식, 대출기간, 중도상환수수료 등 세부...",
+      "published_at": "2026-12-14T10:41+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 4,
+      "category": "금리·대출",
+      "summary": [
+        "주담대 소비자의 고민이 다양한 대출조건 비교로 확대됨",
+        "금융사별 금리와 대출한도·상환방식 등을 비교함",
+        "대출기간과 중도상환수수료도 비교 항목에 포함됨"
+      ],
+      "importance": 2,
+      "tags": [
+        "주택담보대출",
+        "대출조건",
+        "중도상환수수료"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "516247b03e82",
+      "title": "대구 북구 '호반써밋 하이브파크' 단지 내 상가 선착순 계약 중",
+      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/14/2026121401455.html",
+      "naver_url": "https://realty.chosun.com/site/data/html_dir/2026/12/14/2026121401455.html",
+      "source": "조선일보",
+      "description": "‘호반써밋 하이브파크 단지내상가’의 선착순 계약 및 호실별 조건은 현장 상가 1층 분양홍보관에서 상담할 수 있다. 이 단지 아파트는 지하 4층~지상 45층 3개동 규모다. 오피스텔은 지하 1층~지상 25층 1개동으로...",
+      "published_at": "2026-12-14T13:56+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 5,
+      "category": "분양·청약",
+      "summary": [
+        "대구 북구 호반써밋 하이브파크 상가 선착순 계약 중",
+        "호실별 조건은 현장 1층 분양홍보관에서 상담 가능",
+        "아파트는 지하 4층~지상 45층 3개동 규모"
+      ],
+      "importance": 1,
+      "tags": [
+        "대구 북구",
+        "호반써밋 하이브파크",
+        "단지 내 상가"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    }
+  ],
+  "usage": {
+    "model": "gpt-6.1-sol",
+    "calls": 6,
+    "errors": 0,
+    "input_tokens": 13730,
+    "cached_tokens": 0,
+    "output_tokens": 5496,
+    "reasoning_tokens": 119,
+    "cost_usd": 0.0824,
+    "cost_krw": 115
+  }
+}
