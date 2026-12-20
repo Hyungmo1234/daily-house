@@ -1,0 +1,1018 @@
+{
+  "date": "2026-12-21",
+  "date_label": "2026년 12월 21일 (월)",
+  "generated_at": "2026-12-21T01:06+09:00",
+  "keywords_searched": [
+    "부동산",
+    "아파트 매매",
+    "전세",
+    "청약",
+    "주택담보대출",
+    "분양",
+    "재건축"
+  ],
+  "overview": "서울 아파트값은 공공·민간 통계에서 나란히 내림세를 보였지만, 임대차 시장의 부담은 커지고 있습니다. 서울 입주 물량 감소와 수도권 월세 상승이 겹친 가운데, 주담대 금리 상단도 6%를 넘어 주거비와 이자 부담을 함께 살펴야 할 때입니다.",
+  "keywords": [
+    "주택담보대출",
+    "서울아파트",
+    "월세상승",
+    "입주물량",
+    "정비사업",
+    "공공주택",
+    "미분양",
+    "청약"
+  ],
+  "headline_ids": [
+    "40d101c31131",
+    "036130a37397",
+    "27183297e2cb"
+  ],
+  "categories": {
+    "매매·시세": 5,
+    "전월세": 5,
+    "금리·대출": 4,
+    "정책·규제": 3,
+    "재건축·개발": 4,
+    "분양·청약": 5,
+    "기타": 1
+  },
+  "raw_count": 174,
+  "articles": [
+    {
+      "id": "27183297e2cb",
+      "title": "정부 이어 민간 통계서도 서울 아파트값 내림세 전환",
+      "url": "https://www.chosun.com/economy/real_estate/2026/12/21/NDKIG4NX4JGD3JC54GIQJC4RII/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "naver_url": "https://n.news.naver.com/mnews/article/023/0004016502?sid=101",
+      "source": "조선일보",
+      "description": "KB부동산 조사, 매매가 0.02% 하락 서울 아파트값이 정부 통계인 한국부동산원 조사에서 3주째 내린 데 이어, 민간 통계인 KB부동산 조사에서도 하락세로 돌아섰다. 강남권 대단지를 중심으로 가격이 내려간...",
+      "published_at": "2026-12-21T00:38+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매"
+      ],
+      "relevance": 5,
+      "category": "매매·시세",
+      "summary": [
+        "KB부동산 조사 서울 아파트 매매가 0.02% 하락",
+        "한국부동산원 조사에서도 서울 아파트값 3주째 하락",
+        "강남권 대단지를 중심으로 아파트 가격 하락"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울 아파트값",
+        "KB부동산",
+        "한국부동산원"
+      ],
+      "why": "한국부동산원에 이어 KB 조사에서도 서울 아파트값이 하락 전환했습니다. 실수요자와 투자자는 강남권 대단지 중심의 하락 흐름을 매수 가격 판단에 참고할 필요가 있습니다.",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "세계일보",
+          "title": "서울 집값 97주 만에 꺾였다…송파 -0.76%·강남발 조정 한강·외곽 확산",
+          "url": "https://www.segye.com/newsView/20261220508738?OutUrl=naver"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "40d101c31131",
+      "title": "토허제 연장, 전월세난 부추기나…갱신권 못쓰는 서울 전세 2.3배로",
+      "url": "https://www.joongang.co.kr/article/25489220",
+      "naver_url": "https://n.news.naver.com/mnews/article/025/0003573909?sid=101",
+      "source": "중앙일보",
+      "description": "한국부동산원과 부동산R114가 집계한 내년 상반기 서울 공동주택 입주 예정 물량은 8998가구로 올해 하반기(1만8994가구)보다 52.6% 줄어든다. 세제개편을 앞두고 비거주 1주택자와 다주택자 등이 임대 중인 주택을 팔면...",
+      "published_at": "2026-12-21T00:01+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매",
+        "전세",
+        "재건축"
+      ],
+      "relevance": 10,
+      "category": "전월세",
+      "summary": [
+        "내년 상반기 서울 공동주택 입주 예정 8998가구",
+        "올해 하반기 1만8994가구보다 52.6% 감소",
+        "갱신권 못 쓰는 서울 전세가 2.3배로 증가"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울",
+        "전세",
+        "토지거래허가제"
+      ],
+      "why": "내년 상반기 서울 입주 예정 물량이 올해 하반기보다 52.6% 줄어듭니다. 갱신권을 쓰지 못하는 전세도 늘어 세입자는 계약 만료에 대비한 주거비 점검이 중요합니다.",
+      "duplicates": 10,
+      "related": [
+        {
+          "source": "ppss.kr",
+          "title": "서울·경기 토허구역 6개월 연장…'전세 물량 부족·월세 부담' 우려 커...",
+          "url": "https://www.ppss.kr/news/articleView.html?idxno=327599"
+        },
+        {
+          "source": "incheonilbo.com",
+          "title": "토허구역 연장에 전세시장 '직격탄'",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339814"
+        },
+        {
+          "source": "동아일보",
+          "title": "토허구역 연장에 내년 봄 전월세난 심화 우려",
+          "url": "https://www.donga.com/news/Economy/article/all/20261220/135234100/2"
+        },
+        {
+          "source": "세계일보",
+          "title": "토허제 연장에… 전월세난 가중 우려",
+          "url": "https://www.segye.com/newsView/20261220508343?OutUrl=naver"
+        },
+        {
+          "source": "머니투데이",
+          "title": "토허제 연장, 집값 반등 막겠지만...\"전세난 어쩌나\" 세입자 부담 커진...",
+          "url": "https://www.mt.co.kr/estate/2026/12/20/2026122014505056727"
+        },
+        {
+          "source": "국민일보",
+          "title": "갱신권 쓴 2만4000건 계약 만료… 내년 봄 전세난 우려",
+          "url": "https://www.kmib.co.kr/article/20261220501263"
+        },
+        {
+          "source": "동아일보",
+          "title": "[사설]토허제 6개월 연장… 전월세 안정 위한 출구전략 짤 때",
+          "url": "https://www.donga.com/news/Opinion/article/all/20261220/135234921/2"
+        },
+        {
+          "source": "동아일보",
+          "title": "전월세 올랐는데 토허구역 연장…내년 서울-경기 ‘매물 가뭄’ 우려",
+          "url": "https://www.donga.com/news/Economy/article/all/20261220/135232709/1"
+        },
+        {
+          "source": "국민일보",
+          "title": "풀자니 집값, 묶자니 전셋값이 문제… 출구 찾기 어려운 토허제",
+          "url": "https://www.kmib.co.kr/article/20261220501017"
+        },
+        {
+          "source": "아주경제",
+          "title": "[아주부동산 PICK] 토허제 6개월 더…옮길 전셋집 줄고 재계약도 '억' 外",
+          "url": "https://www.ajunews.com/view/20261220164830468"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "036130a37397",
+      "title": "코픽스 3.6%·주담대 상단 6% 돌파…\"내년 봄 이자 충격 온다\"",
+      "url": "https://www.newsis.com/view/NISX20261220_0003916246",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014395214?sid=101",
+      "source": "뉴시스",
+      "description": "18일 부동산 전문가 단희쌤(이의상)은 자신의 유튜브 채널에 출연해 \"한국은행 기준금리 3.5%가 내 대출이자 3.5%라는 뜻이 절대 아니며, 지금 은행 신규 주택담보대출 금리는 이미 평균이 5%를 넘어섰고 상단은 6%를 훨씬...",
+      "published_at": "2026-12-20T22:26+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 5,
+      "category": "금리·대출",
+      "summary": [
+        "코픽스 3.6%, 주택담보대출 금리 상단 6% 돌파함",
+        "전문가는 신규 주담대 평균금리가 5%를 넘었다고 설명함",
+        "기준금리와 실제 대출이자는 다르다는 점을 강조함"
+      ],
+      "importance": 4,
+      "tags": [
+        "코픽스",
+        "주택담보대출",
+        "대출금리"
+      ],
+      "why": "코픽스가 3.6%에 이르고 주담대 금리 상단은 6%를 넘었습니다. 대출을 받아 집을 사려는 실수요자는 한도뿐 아니라 실제 금리에 따른 월 상환액도 따져야 합니다.",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "52470e6efbd6",
+      "title": "공시가 30억 비거주 1주택, 2028년 종부세 3배로 뛴다",
+      "url": "https://www.chosun.com/economy/money/2026/12/21/3KEAJX3BN5DLDJK2UXKBWY2EX4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "naver_url": "https://n.news.naver.com/mnews/article/023/0004016498?sid=101",
+      "source": "조선일보",
+      "description": "크게 오르는 부동산 세금 “비거주·초고가 1주택자와 다주택자는 내년부터 세액을 미리 따져 대응해야... 종합부동산세와 양도소득세 개편에 대해 이같이 조언했다. 개편안에 따라 실거주 중저가 1주택자는 세...",
+      "published_at": "2026-12-21T00:37+09:00",
+      "keywords": [
+        "부동산"
+      ],
+      "relevance": 7,
+      "category": "정책·규제",
+      "summary": [
+        "공시가 30억원 비거주 1주택 종부세 증가 전망.",
+        "해당 종부세는 2028년 3배로 오를 전망.",
+        "종부세·양도세 개편에 따른 사전 세액 점검 조언."
+      ],
+      "importance": 5,
+      "tags": [
+        "종합부동산세",
+        "양도소득세",
+        "비거주 1주택"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "42ac5e2bc38d",
+      "title": "새해 대출 한도 다시 받는 은행들…대출 숨통 트이나",
+      "url": "https://www.newsis.com/view/NISX20261220_0003916445",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014394970?sid=101",
+      "source": "뉴시스",
+      "description": "당시 8·13 부동산 금융 종합대책을 통해 재건축·재개발 사업장의 이주비 대출과 신축 입주단지의 중도금·잔금대출 등 주택공급 관련 주택담보대출(주담대)도 금융회사별 총량관리 목표에서 제외해 별도로 관리하기로...",
+      "published_at": "2026-12-20T15:12+09:00",
+      "keywords": [
+        "주택담보대출",
+        "아파트 매매"
+      ],
+      "relevance": 7,
+      "category": "금리·대출",
+      "summary": [
+        "새해 은행 대출 한도 재부여에 대출 숨통 주목",
+        "8·13 대책서 주택공급 관련 주담대 별도 관리 결정",
+        "정비사업 이주비와 신축 중도금·잔금대출 등 해당"
+      ],
+      "importance": 5,
+      "tags": [
+        "주택담보대출",
+        "대출총량관리",
+        "8·13 대책"
+      ],
+      "why": "",
+      "duplicates": 4,
+      "related": [
+        {
+          "source": "ppss.kr",
+          "title": "5대 시중은행, '새해 대출 한도 재설정'…실수요자 숨통 트이나 규제는...",
+          "url": "https://www.ppss.kr/news/articleView.html?idxno=327601"
+        },
+        {
+          "source": "아주경제",
+          "title": "대출 한도 살아나는 새해…실수요자 자금난 풀릴까",
+          "url": "https://www.ajunews.com/view/20261220150340295"
+        },
+        {
+          "source": "동아일보",
+          "title": "새해 은행 대출 숨통 트일 듯… 올해 한도 남고 내년 재설정",
+          "url": "https://www.donga.com/news/Economy/article/all/20261220/135234098/2"
+        },
+        {
+          "source": "동아일보",
+          "title": "새해 은행 대출 숨통 트일 듯…가계대출 한도 내년 초 ‘재설정’",
+          "url": "https://www.donga.com/news/Economy/article/all/20261220/135232899/1"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "d07e31f75cd5",
+      "title": "집값 하락 경기 외곽까지 대출 묶자 주민들 “실수요자 이동 막아” 반...",
+      "url": "https://www.chosun.com/economy/real_estate/2026/12/21/SKN6WACG5BBWDHG2M7RQXGQ32A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "naver_url": "https://n.news.naver.com/mnews/article/023/0004016503?sid=101",
+      "source": "조선일보",
+      "description": "20일 한국부동산원에 따르면 경기도 내 규제 지역이 한 곳도 없는 18개 시 중 7곳은 올해 누적 아파트 가격 변동률이 마이너스다. 작년 말에 비해 집값이 오히려 떨어졌다는 뜻이다. 경기도 평균 상승률(7.4%)을 웃도는 곳도...",
+      "published_at": "2026-12-21T00:38+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매",
+        "전세",
+        "주택담보대출"
+      ],
+      "relevance": 5,
+      "category": "정책·규제",
+      "summary": [
+        "경기 외곽 대출 규제에 실수요자 이동 제한 반발 제기됨",
+        "경기 비규제 18개 시 중 7곳의 올해 아파트값 하락함",
+        "경기도 아파트 가격 평균 상승률은 7.4%로 집계됨"
+      ],
+      "importance": 4,
+      "tags": [
+        "경기도",
+        "대출 규제",
+        "아파트값"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "b51c8ec5111c",
+      "title": "부산대저 공공주택지구 조성 속도…1만 7973가구 공급",
+      "url": "https://www.news1.kr/local/busan-gyeongnam/6392986",
+      "naver_url": "https://n.news.naver.com/mnews/article/421/0009355343?sid=102",
+      "source": "뉴스1",
+      "description": "특히 전체 가구의 약 51%인 9165가구를 통합공공임대, 공공임대, 공공분양 등 공공주택으로 공급해 무주택 시민과 청년·신혼부부의 주거 안정을 지원한다. 민간분양 7073가구와 민간임대 1502가구도 함께 공급해 다양한...",
+      "published_at": "2026-12-20T23:15+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 7,
+      "category": "재건축·개발",
+      "summary": [
+        "부산대저 공공주택지구에 1만7973가구 공급.",
+        "전체의 약 51%인 9165가구를 공공주택으로 공급.",
+        "민간분양 7073가구와 민간임대 1502가구 공급."
+      ],
+      "importance": 4,
+      "tags": [
+        "부산대저",
+        "공공주택지구",
+        "공공주택"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "e6d40f918074",
+      "title": "1차 공공기관 혁신도시 이전 7년…내보낸 수도권이 더 성장했다",
+      "url": "https://www.khan.co.kr/article/202612202154005",
+      "naver_url": "https://n.news.naver.com/mnews/article/032/0003490157?sid=101",
+      "source": "경향신문",
+      "description": "공공기관과 기업·대학·연구기관 간 협업을 촉진하기 위한 혁신도시 산학연 클러스터의 분양 면적 대비 입주율도 56.6%에 그쳤다. 이에 오는 23일 발표하는 2차 공공기관 지방 이전은 공공기관을 지역별로 고르게...",
+      "published_at": "2026-12-20T21:54+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 4,
+      "category": "정책·규제",
+      "summary": [
+        "1차 공공기관 혁신도시 이전 7년 경과함",
+        "혁신도시 산학연 클러스터 입주율 56.6%에 그침",
+        "2차 공공기관 지방 이전은 오는 23일 발표 예정"
+      ],
+      "importance": 4,
+      "tags": [
+        "혁신도시",
+        "공공기관 지방 이전",
+        "산학연 클러스터"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "41dc8ad638e2",
+      "title": "재건축·재개발, 서울 비중이 72%…지방 일감은 못 쳐다보는 건설사들",
+      "url": "https://www.mk.co.kr/article/12238838",
+      "naver_url": "https://n.news.naver.com/mnews/article/009/0005780409?sid=101",
+      "source": "매일경제",
+      "description": "서울 주요 지역은 집값과 분양가 상승으로 공사비 인상분을 흡수할 수 있지만 지방은 집값 침체와 미분양 여파로 분양가를 높이기 어렵다. 한 대형 건설사 관계자는 “3년 전부터 도시정비사업 전략이 선별 수주로...",
+      "published_at": "2026-12-20T21:51+09:00",
+      "keywords": [
+        "분양",
+        "재건축"
+      ],
+      "relevance": 9,
+      "category": "재건축·개발",
+      "summary": [
+        "재건축·재개발에서 서울이 차지하는 비중 72%",
+        "서울 주요 지역은 가격 상승으로 공사비 인상분 흡수 가능",
+        "지방은 집값 침체와 미분양으로 분양가 인상 어려움"
+      ],
+      "importance": 4,
+      "tags": [
+        "도시정비사업",
+        "서울",
+        "선별수주"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "bf9df09c8146",
+      "title": "아파트 매매가격 제자리 걸음인데 월세는 14% 상승...월세 선호 '뚜렷'",
+      "url": "https://www.ikbc.co.kr/article/view/kbc202612200042",
+      "naver_url": "https://n.news.naver.com/mnews/article/660/0000124028?sid=101",
+      "source": "ikbc.co.kr",
+      "description": "광주권 아파트 매매가격이 몇 년째 제자리걸음을 하고 있지만, 월세 가격은 가파르게 오르고 있습니다. 매매 대신 임대를, 전세 대신 월세를 찾는 수요가 몰리면서 월세 가격이 뛴 것으로 분석됩니다. 정경원 기자입니다....",
+      "published_at": "2026-12-20T21:13+09:00",
+      "keywords": [
+        "아파트 매매",
+        "전세"
+      ],
+      "relevance": 8,
+      "category": "전월세",
+      "summary": [
+        "광주권 아파트 매매가격이 몇 년째 제자리걸음함",
+        "아파트 매매가격 정체 속 월세는 14% 상승함",
+        "매매 대신 임대, 전세 대신 월세 수요가 몰린 것으로 분석됨"
+      ],
+      "importance": 4,
+      "tags": [
+        "광주",
+        "월세",
+        "아파트 매매가격"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "c22abc30e026",
+      "title": "미분양 늪에 수주절벽…부동산 PF 부실화 경고등",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095020",
+      "naver_url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095020",
+      "source": "kyongbuk.co.kr",
+      "description": "대구·경북 부동산 시장이 미분양 누적과 건설경기 침체라는 이중고를 겪는 가운데, 시행사들의 자금난이... 국토교통부의 2026년 10월 주택통계에 따르면 10월 말 기준 대구의 미분양 주택은 3천569가구, 경북은...",
+      "published_at": "2026-12-20T20:04+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 8,
+      "category": "금리·대출",
+      "summary": [
+        "대구·경북 미분양 누적과 건설경기 침체가 겹침",
+        "시행사 자금난 속 부동산 PF 부실화 경고 제기됨",
+        "2026년 10월 말 대구 미분양 주택은 3569가구로 집계됨"
+      ],
+      "importance": 4,
+      "tags": [
+        "대구·경북",
+        "미분양",
+        "부동산 PF"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "fd0140e5d834",
+      "title": "월세 280만 원 동탄…경기 아파트 월세 '역대 최대' 상승",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090105.html",
+      "naver_url": "https://n.news.naver.com/mnews/article/448/0000658592?sid=101",
+      "source": "TV조선",
+      "description": "전세 가격이 치솟으면서 서울 아파트의 평균 월세가 처음으로 170만 원을 넘었습니다. 이제 1년에 2천만 원... 임지현 / 동탄 공인중개사 \"전세가 월세가 두개 동시에 올라가고 있는데요. 전세가가 워낙 높다 보니까...",
+      "published_at": "2026-12-20T19:22+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 5,
+      "category": "전월세",
+      "summary": [
+        "경기 아파트 월세가 역대 최대 상승을 기록함.",
+        "서울 아파트 평균 월세가 처음 170만원을 넘음.",
+        "동탄에서 월세 280만원 아파트 사례가 소개됨."
+      ],
+      "importance": 4,
+      "tags": [
+        "경기",
+        "동탄",
+        "아파트 월세"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "MBN",
+          "title": "동탄 '월 200만 원 이상' 계약 3배로…경기남부 월세도 뛰었다",
+          "url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237365"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "bafc24fa54b6",
+      "title": "노·도·강은 팔고, 강남3구는 물려줬다",
+      "url": "https://www.hankyung.com/article/2026122012881",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005367757?sid=101",
+      "source": "한국경제",
+      "description": "반면 집값이 조정 국면에 접어든 강남 3구(강남·서초·송파구)에서는 매매 대신 증여를 택하는 ‘버티기’... 20일 법원 등기정보광장에 따르면 올해 1~11월 서울에서 아파트, 오피스텔, 상가 등 집합건물을 20년 이상...",
+      "published_at": "2026-12-20T17:46+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 5,
+      "category": "매매·시세",
+      "summary": [
+        "노원·도봉·강북은 매도, 강남3구는 증여 선택.",
+        "강남3구 집값이 조정 국면에 접어든 상황.",
+        "강남·서초·송파에서 매매 대신 증여 택한 사례 소개."
+      ],
+      "importance": 4,
+      "tags": [
+        "노도강",
+        "강남3구",
+        "증여"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "한국경제",
+          "title": "노도강 집주인들 앞다퉈 집 파는데…강남은 '뜻밖의 선택'",
+          "url": "https://www.hankyung.com/article/2026122012921"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "536d53ec60cc",
+      "title": "[단독] 5년 고정금리 끝나자…이자 못 버티는 영끌족 ‘매도 러시’",
+      "url": "https://www.mk.co.kr/article/12238787",
+      "naver_url": "https://n.news.naver.com/mnews/article/009/0005780378?sid=101",
+      "source": "매일경제",
+      "description": "당시 주택 거래가 급증했던 데다 혼합형 주택담보대출의 고정금리 적용 기간이 속속 끝나면서 불어난 이자 부담이 매도를 부추기고 있다는 분석이 나온다. 20일 매일경제가 대법원 등기정보광장의 부동산 소유권...",
+      "published_at": "2026-12-20T17:44+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 3,
+      "category": "금리·대출",
+      "summary": [
+        "혼합형 주택담보대출의 고정금리 적용 기간 종료.",
+        "5년 고정금리 종료 뒤 이자 부담 증가를 다룸.",
+        "불어난 이자 부담이 매도를 부추긴다는 분석 제시."
+      ],
+      "importance": 4,
+      "tags": [
+        "주택담보대출",
+        "고정금리",
+        "이자 부담"
+      ],
+      "why": "",
+      "duplicates": 2,
+      "related": [
+        {
+          "source": "매일경제",
+          "title": "저금리 대출로 산 집 … 다시 토해낸 영끌족",
+          "url": "https://www.mk.co.kr/article/12238777"
+        },
+        {
+          "source": "매일경제",
+          "title": "대출금리 '2% → 5%'… 영끌족 몰렸던 노도강서 매물 속출",
+          "url": "https://www.mk.co.kr/article/12238774"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "c266f44d2016",
+      "title": "내년 서울 아파트 분양 1만가구 '큰장'… 강북에 절반 몰려",
+      "url": "https://www.mk.co.kr/article/12238681",
+      "naver_url": "https://n.news.naver.com/mnews/article/009/0005780298?sid=101",
+      "source": "매일경제",
+      "description": "이달 말 청약이 예상되는 '디에이치 반포124'를 포함한 올해 분양 물량(6148가구)보다 3466가구 많다.... 분양 물량은 늘지만 입주 절벽이 예고된 만큼 청약 경쟁은 여전히 치열할 전망이다. 부동산114에 따르면 서울...",
+      "published_at": "2026-12-20T17:20+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 7,
+      "category": "분양·청약",
+      "summary": [
+        "내년 서울 아파트 분양은 1만가구 규모 예정.",
+        "내년 물량은 올해보다 3466가구 많고 절반은 강북.",
+        "입주 절벽 예고로 청약 경쟁은 여전히 치열할 전망."
+      ],
+      "importance": 4,
+      "tags": [
+        "서울",
+        "강북",
+        "아파트 분양"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "c639d01da443",
+      "title": "[현장 칼럼] 집값 따라 평가 달라지는 부동산 기자의 숙명",
+      "url": "https://www.fntimes.com/html/view.php?ud=20261219001914226dd55077bc2_18",
+      "naver_url": "https://www.fntimes.com/html/view.php?ud=20261219001914226dd55077bc2_18",
+      "source": "한국금융신문",
+      "description": "KB부동산 월간 주택가격동향을 토대로 서울 25개 자치구의 올해 1~11월 아파트 매매가격 상승률을 분석한... 국민 누구나 부동산 시장과 정책을 불안하게 바라보고 있다는 사실이다. 집값이 오를까 걱정하는 사람도, 내릴까...",
+      "published_at": "2026-12-21T00:02+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매",
+        "전세"
+      ],
+      "relevance": 7,
+      "category": "기타",
+      "summary": [
+        "집값에 따라 달라지는 부동산 기자 평가를 다룬 칼럼.",
+        "KB부동산 자료로 서울 25개 구 상승률 분석.",
+        "부동산 시장과 정책에 대한 국민 불안을 언급함."
+      ],
+      "importance": 3,
+      "tags": [
+        "서울",
+        "KB부동산",
+        "부동산 칼럼"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "e21bf6015176",
+      "title": "소득 증가보다 빠른 집값 상승…전문가 \"중산층 살 수 있는 서울 아파트...",
+      "url": "https://www.newsis.com/view/NISX20261220_0003916403",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014395208?sid=101",
+      "source": "뉴시스",
+      "description": "이어 \"서울 중위가격 아파트가 13억1000만원 정도인데 이자가 5%가 넘는다\"며 \"내 집을 마련하지 못하면 전세자금 대출 이자나 월세를 내야 하고, 이사 비용과 중개 수수료도 들 수밖에 없다\"고 했다. 주거가 불안하면 그...",
+      "published_at": "2026-12-20T21:22+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 6,
+      "category": "매매·시세",
+      "summary": [
+        "소득 증가보다 빠른 집값 상승 문제 제기됨",
+        "전문가는 서울 아파트 중위가격을 약 13억1000만원으로 언급함",
+        "무주택자는 전세대출 이자나 월세 부담이 발생함"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울 아파트",
+        "집값",
+        "주거비"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "3bd91a512b08",
+      "title": "서울 분양·입주권 11~12월 60건 거래…반포 래미안 트리니원 46억원 최...",
+      "url": "https://www.betanews.net/article/view/beta202612200036",
+      "naver_url": "https://www.betanews.net/article/view/beta202612200036",
+      "source": "betanews.net",
+      "description": "수도권·규제지역 내 주택담보대출 한도도 15억원 초과~25억원 이하 주택은 4억원, 25억원 초과 주택은 2억원으로 축소했다. 한국은행도 지난달 26일 기준금리를 연 3.00%에서 3.25%로 인상했다. 이번 고가 거래 상위 5건...",
+      "published_at": "2026-12-20T19:46+09:00",
+      "keywords": [
+        "주택담보대출",
+        "분양",
+        "재건축"
+      ],
+      "relevance": 8,
+      "category": "매매·시세",
+      "summary": [
+        "서울 분양·입주권이 11~12월 60건 거래됨",
+        "반포 래미안 트리니원이 46억원에 거래됨",
+        "25억원 초과 주택의 주담대 한도가 2억원으로 축소됨"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울",
+        "분양·입주권",
+        "래미안 트리니원"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "6aa92b91d1be",
+      "title": "집 팔려는 사람 늘고 금리는 상승…전문가 \"2027 서울 집값 안정될 것\"",
+      "url": "https://www.newsis.com/view/NISX20261220_0003916427",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014395195?sid=101",
+      "source": "뉴시스",
+      "description": "그러면서 \"전월세 가격은 지금도 상승한다고 걱정을 많이 하고 있지만 내년에도 이런 추세가 유지되는 반면 아파트 가격은 안정세가 조금 더 길어지지 않을까 생각한다\"고 했다. 이에 따라 정부 정책도 매매 시장에서...",
+      "published_at": "2026-12-20T19:26+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 4,
+      "category": "매매·시세",
+      "summary": [
+        "매도 희망자 증가와 금리 상승 흐름 전해짐",
+        "전문가는 2027년 서울 집값 안정 전망 제시함",
+        "전월세 상승세는 내년에도 유지될 것으로 전망함"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울 집값",
+        "전월세",
+        "금리 상승"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "24667a708f37",
+      "title": "LH, 청년 주거복지 토론회 개최…전세임대 개선·공급 확대",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787740",
+      "naver_url": "https://www.gukjenews.com/news/articleView.html?idxno=3787740",
+      "source": "gukjenews.com",
+      "description": "LH 주거복지 토론회(전세임대) 한국토지주택공사(LH)는 18일 서울 종로구 연지동의 청년 매입임대주택에서 '국민이 바라는 전세임대주택'을 주제로 주거복지 국민소통 토론회를 열었다고 20일 밝혔다. 전월세 시장 불안과...",
+      "published_at": "2026-12-20T19:24+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 9,
+      "category": "전월세",
+      "summary": [
+        "LH가 18일 전세임대 주거복지 토론회를 개최함",
+        "서울 종로구 연지동 청년 매입임대주택에서 진행함",
+        "국민이 바라는 전세임대주택을 주제로 소통함"
+      ],
+      "importance": 3,
+      "tags": [
+        "LH",
+        "전세임대",
+        "청년 주거복지"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "c2be456f3351",
+      "title": "GS건설, 올해 정비사업 수주 11조원 돌파…창사이래 최대",
+      "url": "https://www.dt.co.kr/article/12101553?ref=naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/029/0003065416?sid=101",
+      "source": "디지털타임스",
+      "description": "20일 업계에 따르면 GS건설은 이날 경기 광명 하안주공12단지 재건축(1조3781억원)과 서울 금천구 독산2구역 재개발(8335억원)공사를 수주했다. 하안주공12단지 재건축은 광명 하안동 일대에 지하 4층∼지상 49층, 13개...",
+      "published_at": "2026-12-20T17:53+09:00",
+      "keywords": [
+        "재건축",
+        "분양"
+      ],
+      "relevance": 4,
+      "category": "재건축·개발",
+      "summary": [
+        "GS건설 올해 정비사업 수주 11조원 돌파",
+        "광명 하안주공12단지 재건축 1조3781억원 수주",
+        "서울 독산2구역 재개발 8335억원 공사 수주"
+      ],
+      "importance": 3,
+      "tags": [
+        "GS건설",
+        "하안주공12단지",
+        "독산2구역"
+      ],
+      "why": "",
+      "duplicates": 8,
+      "related": [
+        {
+          "source": "industrynews.co.kr",
+          "title": "GS건설, 도시정비 수주액 '11조 돌파'…창사 이래 최대",
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91885"
+        },
+        {
+          "source": "segyebiz.com",
+          "title": "자이 앞세운 GS건설, 올해 도시정비 수주 11조원 돌파",
+          "url": "http://www.segyebiz.com/newsView/20261220509409?OutUrl=naver"
+        },
+        {
+          "source": "gokorea.kr",
+          "title": "GS건설, 도시정비 수주 11조원 돌파…하루 만에 2조2천억원 추가",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=889903"
+        },
+        {
+          "source": "tfmedia.co.kr",
+          "title": "GS건설, 하루에만 2.2조 도시정비 수주…올해 누적 11조원 돌파",
+          "url": "https://www.tfmedia.co.kr/news/article.html?no=209897"
+        },
+        {
+          "source": "ppss.kr",
+          "title": "GS건설, '도시정비 수주액 11조원 첫 돌파'…창사 이래 최대 실적",
+          "url": "https://www.ppss.kr/news/articleView.html?idxno=327658"
+        },
+        {
+          "source": "newsinside.kr",
+          "title": "GS건설, 하루 2.2조원 수주…도시정비사업 사상 첫 11조 돌파",
+          "url": "https://www.newsinside.kr/news/articleView.html?idxno=5076023"
+        },
+        {
+          "source": "businessplus.kr",
+          "title": "[비즈+]GS건설, 도시정비 수주 11조 돌파…11년 만에 최대 기록 경신",
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121768"
+        },
+        {
+          "source": "livebiz.today",
+          "title": "GS건설, 올해 도시정비 수주 11.2조원으로 창사 이래 최대 기록 경신",
+          "url": "https://www.livebiz.today/news/articleView.html?idxno=207834"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "6530a2a465b4",
+      "title": "“이해관계 조율 쉽지않아”…사업 지연 우려에 여의도 미성도 “상가 ...",
+      "url": "https://www.sedaily.com/article/20128934?ref=naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/011/0004694762?sid=101",
+      "source": "서울경제",
+      "description": "공사비 상승으로 재건축 사업에서 속도의 중요성이 커지는 가운데 상가 소유주들과의 갈등을 줄이기 위해 주택과 상가를 분리해서 정비사업을 추진하는 곳이 늘고 있다. 상가를 정비구역에서 제외하고 아파트만 재건축하...",
+      "published_at": "2026-12-20T17:51+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 5,
+      "category": "재건축·개발",
+      "summary": [
+        "공사비 상승으로 재건축 사업 속도의 중요성 부각됨",
+        "상가 소유주와 갈등 줄이려 주택·상가 분리 추진 증가함",
+        "상가를 정비구역에서 제외하고 아파트만 재건축 추진함"
+      ],
+      "importance": 3,
+      "tags": [
+        "재건축",
+        "상가 분리",
+        "여의도 미성"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "578198871775",
+      "title": "전세 밀어낸 월세…인천 임대차시장 판도 흔들",
+      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339819",
+      "naver_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339819",
+      "source": "incheonilbo.com",
+      "description": "올해 월세 100만원 시대를 연 인천 아파트 임대차시장이 '월세 굳히기'에 들어갔다. 매달 내야 하는... 지난달 인천 주택 매매가격지수는 지난해 같은 달보다 0.03% 오르는 데 그쳤지만 전세가격지수는 3.62...",
+      "published_at": "2026-12-20T17:46+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 11,
+      "category": "전월세",
+      "summary": [
+        "인천 아파트 임대차시장 올해 월세 100만원 시대",
+        "인천 임대차시장에서 월세 굳히기 흐름 부각",
+        "지난달 인천 주택 매매가격지수 전년 동월 대비 0.03% 상승"
+      ],
+      "importance": 3,
+      "tags": [
+        "인천",
+        "월세",
+        "임대차시장"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "7f885ecb7a69",
+      "title": "평택 '반세권' 공공분양 … 8호선 역세권 성남도 청약",
+      "url": "https://www.mk.co.kr/article/12238695",
+      "naver_url": "https://n.news.naver.com/mnews/article/009/0005780311?sid=101",
+      "source": "매일경제",
+      "description": "3929가구가 청약 접수를 진행한다. 수도권에서는 경기도 성남에서 역세권 신축 아파트가 공급된다.... 지방에서는 부산 해운대구 반여동에서 'e편한세상 센텀 리버루체'가 청약을 진행한다. 반여4구역을...",
+      "published_at": "2026-12-20T17:25+09:00",
+      "keywords": [
+        "청약",
+        "재건축"
+      ],
+      "relevance": 7,
+      "category": "분양·청약",
+      "summary": [
+        "평택 공공분양 등 3929가구 청약 접수 진행",
+        "경기도 성남에서 역세권 신축 아파트 공급",
+        "부산 반여동 e편한세상 센텀 리버루체 청약 진행"
+      ],
+      "importance": 3,
+      "tags": [
+        "평택",
+        "성남",
+        "청약"
+      ],
+      "why": "",
+      "duplicates": 3,
+      "related": [
+        {
+          "source": "srtimes.kr",
+          "title": "[12월 넷째주 분양동향] 전국 3,929가구 청약…서울·인천 숨 고르는 사...",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220883"
+        },
+        {
+          "source": "서울경제",
+          "title": "남한산성입구역 한신더휴 아르크엘 등 전국 3900가구 분양 [분양캘린더...",
+          "url": "https://www.sedaily.com/article/20128932?ref=naver"
+        },
+        {
+          "source": "pinpointnews.co.kr",
+          "title": "[이번주 청약 길잡이] '남한산성입구역 한신더휴 아르크엘'등 전국 3929가...",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516057"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "a34052887450",
+      "title": "[부동산 손자병법] 학원가 가까운 중계 백사마을 … 뉴타운 '마지막 퍼...",
+      "url": "https://www.mk.co.kr/article/12238620",
+      "naver_url": "https://n.news.naver.com/mnews/article/009/0005780262?sid=101",
+      "source": "매일경제",
+      "description": "서울 청약 열기는 한풀 꺾였지만 여전히 뜨거웠다. 한국부동산원 청약홈에 따르면 올해 들어 지난 16일까지 서울 아파트 1순위 청약 접수 건수는 16만2014건으로 지난해 같은 기간(29만7648건)보다 46% 줄었고, 평균...",
+      "published_at": "2026-12-20T16:11+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 5,
+      "category": "분양·청약",
+      "summary": [
+        "올해 서울 아파트 1순위 청약 접수 감소함",
+        "지난 16일까지 청약 접수 16만2014건 기록함",
+        "지난해 같은 기간 29만7648건보다 46% 감소함"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울 청약",
+        "청약홈",
+        "중계 백사마을"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "13889ada1992",
+      "title": "삼성전자 출퇴근 편리… 분양가 상한제 적용",
+      "url": "https://www.chosun.com/economy/real_estate/2026/12/21/7UKTFMYUMNG3RHSMZOJ4E35E6Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "naver_url": "https://n.news.naver.com/mnews/article/023/0004016501?sid=101",
+      "source": "조선일보",
+      "description": "지난 9월 먼저 청약을 받은 A12·65블록 1779가구를 더하면 고덕국제신도시에 같은 이름의 아파트가... 청약은 오는 22일 특별 공급, 23일 1순위, 24일 2순위 순으로 받는다. 당첨자 발표일이 블록별로 내년 1월 4~6일로...",
+      "published_at": "2026-12-21T00:38+09:00",
+      "keywords": [
+        "청약",
+        "분양"
+      ],
+      "relevance": 7,
+      "category": "분양·청약",
+      "summary": [
+        "고덕국제신도시에 분양가 상한제 적용 아파트 공급.",
+        "청약은 22일 특별공급, 23일 1순위로 진행함.",
+        "블록별 당첨자 발표는 내년 1월 4~6일 예정."
+      ],
+      "importance": 2,
+      "tags": [
+        "고덕국제신도시",
+        "분양가 상한제",
+        "청약"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "91dbf31f888c",
+      "title": "평거생활권·진양호 품은 ‘엘리프 진주’ 견본주택 개관",
+      "url": "https://www.busan.com/view/busan/view.php?code=2026122009541705817",
+      "naver_url": "https://n.news.naver.com/mnews/article/082/0001412576?sid=102",
+      "source": "부산일보",
+      "description": "분양 일정은 오는 28일 특별공급을 시작으로 29일 1순위, 30일 2순위 청약을 접수한다. 당첨자 발표는 내년 1월 6일이며, 정당계약은 1월 18일부터 20일까지 사흘간 진행된다. 입주는 2029년 11월 예정이며 견본주택은...",
+      "published_at": "2026-12-20T15:39+09:00",
+      "keywords": [
+        "청약",
+        "분양"
+      ],
+      "relevance": 5,
+      "category": "분양·청약",
+      "summary": [
+        "엘리프 진주 견본주택 개관 및 분양 일정 공개함",
+        "28일 특별공급, 29일 1순위 청약 접수함",
+        "당첨자 발표는 내년 1월 6일, 입주는 2029년 11월 예정"
+      ],
+      "importance": 2,
+      "tags": [
+        "엘리프 진주",
+        "청약",
+        "진주"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "gnmaeil.com",
+          "title": "'엘리프 진주' 판문지구 마지막 자리 신규 분양한다",
+          "url": "http://www.gnmaeil.com/news/articleView.html?idxno=601292"
+        }
+      ],
+      "source_known": true
+    }
+  ],
+  "usage": {
+    "model": "gpt-6.1-sol",
+    "calls": 6,
+    "errors": 0,
+    "input_tokens": 13834,
+    "cached_tokens": 0,
+    "output_tokens": 4516,
+    "reasoning_tokens": 111,
+    "cost_usd": 0.0728,
+    "cost_krw": 102
+  }
+}
