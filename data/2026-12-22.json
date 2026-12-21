@@ -1,0 +1,898 @@
+{
+  "date": "2026-12-22",
+  "date_label": "2026년 12월 22일 (화)",
+  "generated_at": "2026-12-22T00:02+09:00",
+  "keywords_searched": [
+    "부동산",
+    "아파트 매매",
+    "전세",
+    "청약",
+    "주택담보대출",
+    "분양",
+    "재건축"
+  ],
+  "overview": "보유세 부담 확대 전망과 1기 신도시 재건축 물량 증가가 주택 보유·공급 계획의 주요 변수로 떠올랐습니다. 서울 아파트값은 3주 연속 하락한 반면, 부산에서는 전셋값 상승에 따른 보증금 반환 위험을 경계하는 목소리가 나왔습니다.",
+  "keywords": [
+    "재건축",
+    "재개발",
+    "주택공급",
+    "전세보증금",
+    "아파트값",
+    "신도시",
+    "GTX",
+    "보유세"
+  ],
+  "headline_ids": [
+    "495f5f550b95",
+    "02eda5087708",
+    "dfec771841d5"
+  ],
+  "categories": {
+    "정책·규제": 5,
+    "전월세": 4,
+    "재건축·개발": 6,
+    "분양·청약": 4,
+    "매매·시세": 3,
+    "금리·대출": 2
+  },
+  "raw_count": 183,
+  "articles": [
+    {
+      "id": "495f5f550b95",
+      "title": "부동산 세제개편에 종부세 부담 5년간 5조원 증가 전망… 양도세도 실거...",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364763",
+      "naver_url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364763",
+      "source": "biztribune.co.kr",
+      "description": "| ChatGPT 제작 이미지 정부 부동산 세제개편으로 향후 5년간 개인의 주택분 종합부동산세 부담이 5조원 이상 늘어날 것으로 전망됐다. 주택 공시가격이 상승하지 않더라도 종부세 세수가 기존 제도보다 두 배 이상...",
+      "published_at": "2026-12-21T21:16+09:00",
+      "keywords": [
+        "부동산"
+      ],
+      "relevance": 8,
+      "category": "정책·규제",
+      "summary": [
+        "정부 부동산 세제개편에 개인 주택분 종부세 증가 전망",
+        "향후 5년간 종부세 부담이 5조원 이상 늘어날 전망",
+        "공시가격 상승 없이도 종부세 세수 두 배 이상 전망"
+      ],
+      "importance": 5,
+      "tags": [
+        "종합부동산세",
+        "부동산 세제개편"
+      ],
+      "why": "세제개편으로 향후 5년간 개인 주택분 종부세 부담이 5조원 이상 늘어날 전망입니다. 주택 보유자와 투자자는 공시가격 상승이 없어도 늘어날 세 부담을 살펴야 합니다.",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "dfec771841d5",
+      "title": "매매가 육박하는 전셋값…보증금 떼일라 ‘비상’",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744678&ref=A",
+      "naver_url": "https://n.news.naver.com/mnews/article/056/0012317673?sid=101",
+      "source": "KBS",
+      "description": "[강정규/동아대 부동산대학원 원장 : \"전세가율이 70%부터는 주의 깊게 살펴볼 필요가 있다고 생각하고, 특히 80%가 넘어가면은 보증금 반환 위험을 보다 적극적으로 점검할 필요가 있습니다.\"] 부산 전셋값 오름세가...",
+      "published_at": "2026-12-21T22:08+09:00",
+      "keywords": [
+        "부동산",
+        "아파트 매매",
+        "전세"
+      ],
+      "relevance": 4,
+      "category": "전월세",
+      "summary": [
+        "부산 전셋값 오름세와 보증금 반환 위험을 다룸",
+        "강정규 원장은 전세가율 70%부터 주의가 필요하다고 밝힘",
+        "전세가율 80% 초과 시 보증금 반환 위험의 적극 점검을 권고함"
+      ],
+      "importance": 4,
+      "tags": [
+        "부산",
+        "전세가율",
+        "전세보증금"
+      ],
+      "why": "부산에서 전셋값이 매매가에 육박하며 세입자의 보증금 반환 위험이 쟁점으로 떠올랐습니다. 기사 속 전문가는 전세가율 70%부터 주의하고, 80% 초과 시 적극 점검하라고 권고합니다.",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "KBS",
+          "title": "매매가 육박하는 전셋값…보증금 떼일라 ‘비상’",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744405&ref=A"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "02eda5087708",
+      "title": "1기 신도시 재건축 9만9017가구 확정 ‘4배 증가’",
+      "url": "https://www.khan.co.kr/article/202612212110025",
+      "naver_url": "https://n.news.naver.com/mnews/article/032/0003490408?sid=101",
+      "source": "경향신문",
+      "description": "내년 경기 고양시 일산, 성남시 분당 등 1기 신도시에서 재건축 등 정비사업에 들어갈 수 있는 아파트가... 시장이 재건축·리모델링 등 정비사업을 하기 위해 지정하는 구역이다. 구역으로 지정되면 용적률을...",
+      "published_at": "2026-12-21T21:10+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 6,
+      "category": "재건축·개발",
+      "summary": [
+        "1기 신도시 재건축 물량 9만9017가구로 확정",
+        "내년 정비사업 가능 물량이 4배 증가함",
+        "경기 고양시 일산과 성남시 분당 등이 대상"
+      ],
+      "importance": 4,
+      "tags": [
+        "1기 신도시",
+        "재건축",
+        "정비사업"
+      ],
+      "why": "1기 신도시의 내년 정비사업 가능 물량이 9만9017가구로 4배 늘었습니다. 분당·일산 등 해당 지역 실수요자와 투자자는 재건축 추진 규모의 변화에 주목할 필요가 있습니다.",
+      "duplicates": 3,
+      "related": [
+        {
+          "source": "경인일보",
+          "title": "1기 신도시 특별정비구역, 내년 계획보다 4배 확대",
+          "url": "https://www.kyeongin.com/article/1777292"
+        },
+        {
+          "source": "뉴시스",
+          "title": "1기 신도시 내년 특별정비구역 물량 9.9만가구로 확대…일산 3.1만",
+          "url": "https://www.newsis.com/view/NISX20261221_0003918288"
+        },
+        {
+          "source": "imnews.imbc.com",
+          "title": "1기 신도시 내년 특별정비구역 물량 9.9만 가구로 확대",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10002137_36932.html"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "3c16f74b7d7d",
+      "title": "[사설] 3기 신도시 왕숙지구, 지체되는 공급 속도전",
+      "url": "https://www.kyeongin.com/article/1777310",
+      "naver_url": "https://www.kyeongin.com/article/1777310",
+      "source": "경인일보",
+      "description": "이런 이유로 입주 시기도 수개월에서 수년 늦춰지며 사전청약자들의 피해가 발생하고 있다. 지난 9월 국토교통부가 국회에 제출한 ‘3기 신도시 사전청약 단지별 본청약 및 입주 일정 변경 현황’ 자료에 따르면...",
+      "published_at": "2026-12-21T20:40+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 5,
+      "category": "분양·청약",
+      "summary": [
+        "3기 신도시 왕숙지구 공급 지연을 다룬 사설",
+        "입주 시기가 수개월에서 수년 늦어져 청약자 피해",
+        "국토부가 9월 국회에 청약·입주 일정 변경 자료 제출"
+      ],
+      "importance": 4,
+      "tags": [
+        "왕숙지구",
+        "3기 신도시",
+        "사전청약"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "977e53b9b531",
+      "title": "[이슈추적] 미착공 쌓였지만… LH 경기북부, 내년 공급 2배로 늘린다",
+      "url": "https://www.kyeongin.com/article/1777298",
+      "naver_url": "https://www.kyeongin.com/article/1777298",
+      "source": "경인일보",
+      "description": "2025년에 진행한 왕숙 청약 신청자 41%가 서울 거주자로 집계된 만큼 서울 접근성이 우수한 3기 신도시 공급을 통해 서울 주택 수요를 흡수하겠다는 목표다. LH청약플러스 부동산맵에서도 2021~2022년 사전청약 물량을...",
+      "published_at": "2026-12-21T20:30+09:00",
+      "keywords": [
+        "청약",
+        "분양"
+      ],
+      "relevance": 6,
+      "category": "분양·청약",
+      "summary": [
+        "LH 경기북부가 미착공 누적 속 내년 공급을 2배로 늘릴 계획",
+        "2025년 왕숙 청약 신청자의 41%가 서울 거주자로 집계됨",
+        "서울 접근성이 우수한 3기 신도시 공급으로 서울 수요 흡수 목표"
+      ],
+      "importance": 4,
+      "tags": [
+        "LH 경기북부",
+        "왕숙",
+        "3기 신도시"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "e351b8639d68",
+      "title": "분당 재건축 곧 이주할텐데…바로 옆 경기광주는 공공택지 반발에 '시끌...",
+      "url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237538",
+      "naver_url": "https://n.news.naver.com/mnews/article/057/0001983656?sid=101",
+      "source": "MBN",
+      "description": "1기 신도시 재건축의 선두주자인 성남 분당이 조만간 이주를 앞두고 있는데요. 문제는 이주 수요를 감당할 주택 공급입니다. 인접한 경기 광주에선 정부가 민간 개발을 공공 개발로 전환하면서 오히려 착공 시점이...",
+      "published_at": "2026-12-21T19:55+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 6,
+      "category": "재건축·개발",
+      "summary": [
+        "1기 신도시 성남 분당이 재건축 이주를 앞둠",
+        "분당 이주 수요를 감당할 주택 공급이 쟁점",
+        "인접 경기 광주에서 공공택지 개발에 반발"
+      ],
+      "importance": 4,
+      "tags": [
+        "분당 재건축",
+        "경기 광주",
+        "공공택지"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "fb95e99e5b70",
+      "title": "빠르면 내년 5월 GTX-A 전구간 뚫린다",
+      "url": "https://www.mk.co.kr/article/12239544",
+      "naver_url": "https://n.news.naver.com/mnews/article/009/0005780888?sid=101",
+      "source": "매일경제",
+      "description": "한국부동산원 주간 시세에 따르면 12월 둘째 주 기준 동탄 아파트 매매가격지수는 올해 누적 24.57% 상승했다. 같은 노선의 용인 구성역과 성남역 일대도 서울역 직결 효과를 누릴 것으로 보인다. [ / ]",
+      "published_at": "2026-12-21T17:37+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 6,
+      "category": "재건축·개발",
+      "summary": [
+        "GTX-A 전 구간이 빠르면 내년 5월 개통",
+        "12월 둘째 주 동탄 아파트값 연내 24.57% 상승",
+        "용인 구성역·성남역 일대 서울역 직결 효과 전망"
+      ],
+      "importance": 4,
+      "tags": [
+        "GTX-A",
+        "동탄",
+        "서울역 직결"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "03254f4ab0c7",
+      "title": "방배·마곡까지…신혼부부 '미리내집' 823가구 공급",
+      "url": "https://www.hankyung.com/article/2026122134801",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005368107?sid=101",
+      "source": "한국경제",
+      "description": "서울시는 미리내집 제9차 입주자 모집을 내년 1월 4~6일 서울주택도시개발공사(SH) 인터넷청약시스템에서... 평균 청약 경쟁률은 52.7 대 1이었다. 서울시는 실수요자의 관심을 반영해 앞으로도 매년 4000가구 안팎을...",
+      "published_at": "2026-12-21T17:16+09:00",
+      "keywords": [
+        "청약",
+        "전세"
+      ],
+      "relevance": 6,
+      "category": "전월세",
+      "summary": [
+        "서울시가 신혼부부 미리내집 823가구를 공급함",
+        "방배·마곡 등이 이번 공급 대상에 포함됨",
+        "제9차 입주자 모집은 내년 1월 4~6일 진행"
+      ],
+      "importance": 4,
+      "tags": [
+        "미리내집",
+        "서울시",
+        "신혼부부"
+      ],
+      "why": "",
+      "duplicates": 4,
+      "related": [
+        {
+          "source": "newscammp.co.kr",
+          "title": "주변 전세 시세 56%로 입주 가능…서울시 미리내집 내년 1월 청약",
+          "url": "https://www.newscammp.co.kr/news/articleView.html?idxno=7480"
+        },
+        {
+          "source": "globalepic.co.kr",
+          "title": "미리내집 823세대 모집…10월 서울 아파트 전세 평균 6억 8,877만 원",
+          "url": "https://www.globalepic.co.kr/view.php?ud=202612211920288777edd30f8755_29"
+        },
+        {
+          "source": "breaknews.com",
+          "title": "신혼부부 '미리내집' 823세대 모집..마곡·방배 등 내달 4~6일 신청",
+          "url": "http://www.breaknews.com/1262483"
+        },
+        {
+          "source": "ppss.kr",
+          "title": "서울시, '미리내집 823세대' 신혼부부에 공급…분할납부제 확대",
+          "url": "https://www.ppss.kr/news/articleView.html?idxno=327675"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "05614a0ede2d",
+      "title": "마포·서초 알짜 입지 장기전세로…SH, 1582가구 입주자 모집",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03371846645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "naver_url": "https://n.news.naver.com/mnews/article/018/0006428811?sid=101",
+      "source": "이데일리",
+      "description": "일반공급은 주택 규모에 따라 청약 순위를 정하는 기준이 다르다. 전용면적 85㎡ 이하 주택은 소득 수준과 거주 지역, 청약종합저축 가입 횟수 등을 따진다. 85㎡ 초과 주택은 청약종합저축 예치금액과 가입 기간을...",
+      "published_at": "2026-12-21T17:02+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 6,
+      "category": "전월세",
+      "summary": [
+        "SH가 마포·서초 등 장기전세 1582가구 입주자를 모집함",
+        "전용 85㎡ 이하는 소득·거주지·청약저축 가입 횟수 등을 따짐",
+        "전용 85㎡ 초과는 청약저축 예치금액과 가입 기간을 따짐"
+      ],
+      "importance": 4,
+      "tags": [
+        "SH",
+        "장기전세",
+        "입주자 모집"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "뉴스핌",
+          "title": "SH, 장기전세주택 1582가구 모집...오티에르포레·메이플자이 포함",
+          "url": "https://www.newspim.com/news/view/20261221001061"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "5983d9342ee1",
+      "title": "[집중취재] 토허제 6개월 연장…시행 1년여, 집값 안정 효과는",
+      "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988763",
+      "naver_url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988763",
+      "source": "MBN",
+      "description": "한국부동산원에 따르면 12월 둘째 주 서울 아파트 매매가격은 전주보다 0.10% 하락했습니다. 서울 아파트값이 3주 연속 내린 데다 직전 주 -0.05%와 비교하면 하락 폭도 두 배로 커진 건데요. 특히 송파구와 강남구, 서초구 등...",
+      "published_at": "2026-12-21T16:50+09:00",
+      "keywords": [
+        "아파트 매매",
+        "청약",
+        "전세"
+      ],
+      "relevance": 6,
+      "category": "정책·규제",
+      "summary": [
+        "토지거래허가제 6개월 연장과 집값 안정 효과 점검",
+        "12월 둘째 주 서울 아파트 매매가격 0.10% 하락",
+        "서울 아파트값 3주 연속 하락하며 낙폭 두 배 확대"
+      ],
+      "importance": 4,
+      "tags": [
+        "토지거래허가제",
+        "서울 아파트값",
+        "한국부동산원"
+      ],
+      "why": "",
+      "duplicates": 2,
+      "related": [
+        {
+          "source": "greenpostkorea.co.kr",
+          "title": "'세 낀 집' 유예 넓혔지만 신청 반토막···토허제 6개월 연장에 특례 ...",
+          "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308426"
+        },
+        {
+          "source": "econovill.com",
+          "title": "서울·경기 '토허제' 6개월 연장…전문가 \"절세 압박 속 매수 관망세 짙...",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=761732"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "797fc94179e8",
+      "title": "\"20억 낮춰도 안 팔려\"…고가주택 떨어지고 중저가 아파트 오르는 이유",
+      "url": "https://www.newsis.com/view/NISX20261221_0003917091",
+      "naver_url": "https://n.news.naver.com/mnews/article/003/0014397994?sid=101",
+      "source": "뉴시스",
+      "description": "내년부터 등록임대주택에 대한 세제 혜택 축소와 보유세 부담 등으로 부동산 시장에 급매물이 늘어날... 그는 \"개인적으로 2027년 상반기에 샀으면 좋겠다고 생각한다\"며 \"종합부동산세랑 재산세가 6월1일 기준으로...",
+      "published_at": "2026-12-22T00:00+09:00",
+      "keywords": [
+        "부동산",
+        "전세"
+      ],
+      "relevance": 7,
+      "category": "매매·시세",
+      "summary": [
+        "고가주택 가격 하락과 중저가 아파트 상승을 다룸",
+        "내년 등록임대주택 세제 혜택 축소를 언급함",
+        "보유세 부담 등으로 부동산 급매물 증가를 전망함"
+      ],
+      "importance": 3,
+      "tags": [
+        "고가주택",
+        "중저가 아파트",
+        "보유세"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "a12b2d22ad7d",
+      "title": "84㎡ 턱밑에 59㎡…흔들리는 ‘국민 평형’?",
+      "url": "https://www.mk.co.kr/article/12237778",
+      "naver_url": "https://n.news.naver.com/mnews/article/024/0000110497?sid=101",
+      "source": "매일경제",
+      "description": "서울 국평·59㎡ 가격 격차 30% 뚝 청약 시장도 휩쓴 20평대 아파트 부동산인포가 국토교통부 실거래가를 분석한 결과, 올 10월 1일부터 11월 16일까지 서울 전용 84㎡ 아파트 평균 매매가는 13억2724만원으로 집계됐다....",
+      "published_at": "2026-12-21T21:01+09:00",
+      "keywords": [
+        "아파트 매매",
+        "청약",
+        "주택담보대출",
+        "분양",
+        "재건축"
+      ],
+      "relevance": 5,
+      "category": "매매·시세",
+      "summary": [
+        "서울 전용 84㎡·59㎡ 가격 격차 30% 축소",
+        "10월 1일~11월 16일 서울 실거래가 분석",
+        "서울 전용 84㎡ 평균 매매가 13억2724만원"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울 아파트",
+        "전용 59㎡",
+        "전용 84㎡"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "a3b4c39777cc",
+      "title": "[생활법무카페] 전세사기 임차보증금 최소보장제",
+      "url": "https://www.kyeongin.com/article/1777312",
+      "naver_url": "https://www.kyeongin.com/article/1777312",
+      "source": "경인일보",
+      "description": "2026년 11월13일부터 시행한 개정 전세사기피해자지원 및 주거안정에 관한 특별법의 핵심인 최소보장제는 경... 그러나 국토교통부 산하 심의위원회에서 전세사기피해자(등 다목)로 인정받은 임차인에게 3분의1이라는...",
+      "published_at": "2026-12-21T20:40+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 5,
+      "category": "정책·규제",
+      "summary": [
+        "전세사기 임차보증금 최소보장제를 다룬 법률 칼럼",
+        "개정 전세사기피해자지원 특별법의 핵심 제도로 소개",
+        "국토교통부 산하 심의위원회의 피해자 인정 언급"
+      ],
+      "importance": 3,
+      "tags": [
+        "전세사기",
+        "임차보증금",
+        "최소보장제"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "e8abae612a86",
+      "title": "대우건설, GTX 금정역 역세권1구역 재개발 따냈다…도시정비 수주 8조원...",
+      "url": "https://biz.heraldcorp.com/article/10976445?ref=naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/016/0002739996?sid=101",
+      "source": "헤럴드경제",
+      "description": "특히 목동8단지 재건축사업(1조1799억원), 상도15구역 재개발사업(1조4367억원), 신월시영 재건축사업(1조2551억원) 등 1조원 이상의 사업을 연이어 수주했다. 여의도 화랑아파트 재건축사업도 확보했다. 대우건설이...",
+      "published_at": "2026-12-21T20:27+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 10,
+      "category": "재건축·개발",
+      "summary": [
+        "대우건설이 GTX 금정역 역세권1구역 재개발을 수주함",
+        "목동8단지 재건축사업 1조1799억원을 수주함",
+        "상도15구역 재개발사업 1조4367억원을 수주함"
+      ],
+      "importance": 3,
+      "tags": [
+        "대우건설",
+        "금정역",
+        "재개발"
+      ],
+      "why": "",
+      "duplicates": 4,
+      "related": [
+        {
+          "source": "biztribune.co.kr",
+          "title": "대우건설, GTX 금정역 역세권1구역 수주… 도시정비 누적 8조원 돌파",
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364841"
+        },
+        {
+          "source": "ttlnews.com",
+          "title": "대우건설, GTX 금정역 역세권1구역 재개발 수주… 올해 누적 8조1374억원...",
+          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3174391"
+        },
+        {
+          "source": "consumernews.co.kr",
+          "title": "대우건설, 도시정비 수주액 8조 돌파 '역대 최대'…GTX 금정역 역세권1구...",
+          "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=770993"
+        },
+        {
+          "source": "koreareport.co.kr",
+          "title": "대우건설, 도시정비 수주 8조 돌파…창사 이래 최대",
+          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56255"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "44bfa4e05602",
+      "title": "정치권은 전세사기 대책 포기했나",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734861",
+      "naver_url": "https://www.hidomin.com/news/articleView.html?idxno=734861",
+      "source": "hidomin.com",
+      "description": "22대 국회 출범 이후 의원들은 전세사기 방지를 명분으로 주택임대차보호법 개정안을 경쟁하듯 발의했다.... 당시 국토교통부·법무부·행정안전부·국세청 등 정부 부처들이 국무회의 보고를 통해 발표한 '전세사기 방지...",
+      "published_at": "2026-12-21T19:38+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 8,
+      "category": "정책·규제",
+      "summary": [
+        "22대 국회 출범 후 전세사기 방지 법안 발의함",
+        "의원들이 주택임대차보호법 개정안을 경쟁적으로 발의함",
+        "국토부 등 정부 부처의 전세사기 방지 대책 발표 언급함"
+      ],
+      "importance": 3,
+      "tags": [
+        "전세사기",
+        "주택임대차보호법",
+        "국회"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "9bb221ff6fd8",
+      "title": "[현장] 원도심 활성화 해법…토지은행이 대안",
+      "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80267",
+      "naver_url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80267",
+      "source": "hanyangeconomy.com",
+      "description": "재개발·재건축과 도시재생이 별개로 운영되면서 사업 간 시너지가 제한됐다는 설명이다. 그는 \"도시재생에서 가장 중요한 부분들은 연결이라고 생각한다\"며 \"거점 조성에 그치지 않고 주변 지역과 사업을 연계하는 접근이...",
+      "published_at": "2026-12-21T19:16+09:00",
+      "keywords": [
+        "재건축",
+        "분양"
+      ],
+      "relevance": 5,
+      "category": "재건축·개발",
+      "summary": [
+        "원도심 활성화 해법으로 토지은행 대안 제시",
+        "재개발·재건축과 도시재생의 별도 운영으로 시너지 제한",
+        "거점 조성을 넘어 주변 지역과 사업을 연계하는 접근 강조"
+      ],
+      "importance": 3,
+      "tags": [
+        "토지은행",
+        "원도심",
+        "도시재생"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "hanyangeconomy.com",
+          "title": "[현장] \"원도심 활성화 토지은행서 해법 찾으려면…관건은 재원·광역화...",
+          "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80269"
+        }
+      ],
+      "source_known": false
+    },
+    {
+      "id": "59fb2fe3140a",
+      "title": "IPARK현대산업개발, 용산 숙대입구역세권 재개발 수주 … 연간 6조원 돌...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150341.html",
+      "naver_url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150341.html",
+      "source": "뉴데일리",
+      "description": "한편 IPARK현대산업개발은 올해 광명 하안주공 6·7단지 재건축(1조1430억원), 신월7동 1구역 재개발(9375억원), 의정부 장암2구역 재개발(9002억원), 광주 산수2구역 재개발(6638억원), 성남 태평3구역 공공참여 재개발...",
+      "published_at": "2026-12-21T18:34+09:00",
+      "keywords": [
+        "재건축",
+        "분양"
+      ],
+      "relevance": 5,
+      "category": "재건축·개발",
+      "summary": [
+        "IPARK현대산업개발이 숙대입구역세권 재개발을 수주함",
+        "연간 정비사업 수주액이 6조원을 돌파함",
+        "광명 하안주공 6·7단지 재건축 1조1430억원 수주"
+      ],
+      "importance": 3,
+      "tags": [
+        "IPARK현대산업개발",
+        "숙대입구역",
+        "재개발"
+      ],
+      "why": "",
+      "duplicates": 3,
+      "related": [
+        {
+          "source": "dailyt.co.kr",
+          "title": "IPARK현대산업개발, 숙대입구역세권 재개발 5,596억 원 수주…도시정비...",
+          "url": "https://www.dailyt.co.kr/article/view/dlt202612210022"
+        },
+        {
+          "source": "biztribune.co.kr",
+          "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주… 올해 정비사업 6조72...",
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364800"
+        },
+        {
+          "source": "koreareport.co.kr",
+          "title": "IPARK현대산업개발, 숙대입구역세권 재개발 수주…5596억 규모",
+          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56254"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "f6e84e5ff15f",
+      "title": "'국평 17억원대' 아크메르 동탄, 분상제 어떻게 피했나",
+      "url": "https://www.fnnews.com/news/202612211826318954",
+      "naver_url": "https://n.news.naver.com/mnews/article/014/0005622606?sid=101",
+      "source": "파이낸셜뉴스",
+      "description": "최근 청약접수를 받은 '아크메르 동탄'이 그런 사례다. 이 단지는 공공택지인 동탄1지구에서 조성되는 아파트지만 상한제가 적용되지 않았다. 21일 업계에 따르면 법제처 유권해석을 보면 분양가상한제가 적용되는...",
+      "published_at": "2026-12-21T18:28+09:00",
+      "keywords": [
+        "청약",
+        "분양"
+      ],
+      "relevance": 5,
+      "category": "분양·청약",
+      "summary": [
+        "최근 청약받은 아크메르 동탄의 국평 분양가 17억원대",
+        "공공택지인 동탄1지구 아파트지만 분양가상한제 미적용",
+        "분양가상한제 적용 관련 법제처 유권해석 언급함"
+      ],
+      "importance": 3,
+      "tags": [
+        "아크메르 동탄",
+        "분양가상한제",
+        "동탄1지구"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "7426bb60829d",
+      "title": "윤상현, 청년 대출 간담회…“기성세대가 청년 정책 짜는 게 문제”",
+      "url": "https://www.sedaily.com/article/20129416?ref=naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/011/0004695176?sid=100",
+      "source": "서울경제",
+      "description": "김혜지 전 서울시의원은 “서울 24평 아파트 평균 매매가가 2년 만에 11억 3000만 원대로 올랐는데도 신생아 특례 대출은 주택가격 9억 원, 한도 4억 원에 묶여 있다”며 “정책대출 기준을 지역별 집값과 물가에 맞춰...",
+      "published_at": "2026-12-21T18:13+09:00",
+      "keywords": [
+        "아파트 매매",
+        "전세"
+      ],
+      "relevance": 4,
+      "category": "금리·대출",
+      "summary": [
+        "윤상현이 청년 대출 관련 간담회를 진행함",
+        "김혜지 전 서울시의원이 정책대출 기준 조정을 요구함",
+        "신생아 특례대출은 주택가격 9억원·한도 4억원에 묶임"
+      ],
+      "importance": 3,
+      "tags": [
+        "청년 대출",
+        "신생아 특례대출",
+        "서울"
+      ],
+      "why": "",
+      "duplicates": 2,
+      "related": [
+        {
+          "source": "news2day.co.kr",
+          "title": "윤상현 의원, 청년 대출 '모래주머니' 전락 지적...총상환액 관리·주거...",
+          "url": "https://www.news2day.co.kr/article/20261221500325"
+        },
+        {
+          "source": "뉴스핌",
+          "title": "윤상현 \"청년 정책 청년이 짜야…현행 청년대출, 희망 아닌 모래주머니...",
+          "url": "https://www.newspim.com/news/view/20261221001136"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "f2fe160bb27f",
+      "title": "서부선·고양은평선 추진에 서울 서북권 교통망 확대 기대… 신규 분양...",
+      "url": "https://edu.donga.com/news/articleView.html?idxno=114557",
+      "naver_url": "https://edu.donga.com/news/articleView.html?idxno=114557",
+      "source": "동아일보",
+      "description": "철도 사업 소식이 이어지는 가운데 서북권 아파트 매매가격도 상승세를 보이고 있다. 한국부동산원에 따르면 지난달 서대문구 아파트 매매가격은 1년 전보다 16.07% 올라 서울 평균(10.10%)을 웃돌았다. 은평구도 같은...",
+      "published_at": "2026-12-21T16:42+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 6,
+      "category": "매매·시세",
+      "summary": [
+        "서부선·고양은평선 추진에 서북권 교통망 확대 기대",
+        "지난달 서대문구 아파트값 전년 대비 16.07% 상승",
+        "서대문구 상승률이 서울 평균 10.10%를 웃돎"
+      ],
+      "importance": 3,
+      "tags": [
+        "서부선",
+        "고양은평선",
+        "서대문구"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "5276479a75a3",
+      "title": "[패트롤] 과천시-광명시-시흥시-안양시-하남시",
+      "url": "https://www.ekn.kr/web/view.php?key=20261221026196370",
+      "naver_url": "https://www.ekn.kr/web/view.php?key=20261221026196370",
+      "source": "에너지경제",
+      "description": "주요 사업으로는 민-관 협력 공공임대주택 입주보증금 지원을 비롯해 △청년-신혼부부 주거복지 지원 △전세사기 피해자 지원 △주거위기 응급주택 행복공간 운영 △민-관 협력 주거취약계층 집수리 지원 △안심 온(ON)...",
+      "published_at": "2026-12-21T23:30+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 5,
+      "category": "정책·규제",
+      "summary": [
+        "민관 협력 공공임대주택 입주보증금 지원 포함",
+        "청년·신혼부부 주거복지와 전세사기 피해자 지원",
+        "주거위기 응급주택 운영과 취약계층 집수리 지원"
+      ],
+      "importance": 2,
+      "tags": [
+        "주거복지",
+        "공공임대주택",
+        "전세사기"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "a97fa24720c5",
+      "title": "BNK경남은행, '전입세대정보 온라인 연계서비스' 시행",
+      "url": "https://www.nocutnews.co.kr/news/6625206?utm_source=naver&utm_medium=article&utm_campaign=20261221192541",
+      "naver_url": "https://n.news.naver.com/mnews/article/079/0004222596?sid=102",
+      "source": "노컷뉴스",
+      "description": "BNK경남은행이 주택담보대출 신청 고객들의 서류 제출 부담을 줄이고 금융거래 편의성을 높이기 위해 대출업무 절차를 개선했다. BNK경남은행은 지방은행 최초로 행정안전부와 정보를 연계한 '전입세대정보 온라인...",
+      "published_at": "2026-12-21T19:26+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 4,
+      "category": "금리·대출",
+      "summary": [
+        "BNK경남은행이 전입세대정보 온라인 연계서비스 시행",
+        "주택담보대출 신청 고객의 서류 제출 부담 완화",
+        "지방은행 최초로 행정안전부와 정보를 연계함"
+      ],
+      "importance": 2,
+      "tags": [
+        "BNK경남은행",
+        "주택담보대출",
+        "전입세대정보"
+      ],
+      "why": "",
+      "duplicates": 4,
+      "related": [
+        {
+          "source": "파이낸셜뉴스",
+          "title": "경남銀 '전입세대정보 온라인 연계서비스' 시행",
+          "url": "https://www.fnnews.com/news/202612211817405436"
+        },
+        {
+          "source": "dailypop.kr",
+          "title": "BNK경남은행 주담대 서류 간소화…BNK부산은행 교육메세나탑 19회 연속 ...",
+          "url": "http://www.dailypop.kr/news/articleView.html?idxno=106095"
+        },
+        {
+          "source": "job-post.co.kr",
+          "title": "BNK경남은행, 지방은행 최초 전입세대정보 온라인 연계",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246929"
+        },
+        {
+          "source": "joongangenews.com",
+          "title": "경남은행, 주담대 전입세대정보 온라인 확인…지방은행 최초",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=572661"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "bf0dedec3f66",
+      "title": "더샵·자이 성공 공식 이어갈까…연말·연초 눈여겨볼 '이곳'",
+      "url": "https://www.hankyung.com/article/202612213404i",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005368212?sid=101",
+      "source": "한국경제",
+      "description": "최고 40층 높이로 오는 22일 1순위 청약을 진행한다. 우미건설은 이달 경기 구리시 구리갈매역세권에서 ‘구리갈매역세권 우미린 더 시그니처’를 분양할 예정이다. 분양가상한제가 적용되는 지구 내 첫 우미린 브랜드...",
+      "published_at": "2026-12-21T18:12+09:00",
+      "keywords": [
+        "청약",
+        "분양"
+      ],
+      "relevance": 4,
+      "category": "분양·청약",
+      "summary": [
+        "우미건설이 이달 경기 구리갈매역세권에서 분양 예정",
+        "분양 단지명은 구리갈매역세권 우미린 더 시그니처",
+        "분양가상한제 적용 지구 내 첫 우미린 브랜드 단지"
+      ],
+      "importance": 2,
+      "tags": [
+        "구리갈매역세권",
+        "우미린 더 시그니처",
+        "분양가상한제"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "271ad3e6fa9a",
+      "title": "[공기업 센터] 한국토지주택공사·서울주택도시개발공사",
+      "url": "http://www.iminju.net/news/articleView.html?idxno=174461",
+      "naver_url": "http://www.iminju.net/news/articleView.html?idxno=174461",
+      "source": "iminju.net",
+      "description": "청약은 인터넷과 방문 접수로 진행한다. 서류심사 대상자는 내년 2월 17일, 최종 당첨자는 7월 16일 발표하며 재공급 단지 입주는 8월 이후 이뤄질 예정이다. SH 관계자는 \"장기전세주택1은 무주택 서울시민의 주거...",
+      "published_at": "2026-12-21T17:16+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 10,
+      "category": "전월세",
+      "summary": [
+        "장기전세주택 청약은 인터넷과 방문 접수로 진행함",
+        "서류심사 대상자는 내년 2월 17일 발표 예정",
+        "최종 당첨자는 7월 16일 발표하며 재공급 입주는 8월 이후 예정"
+      ],
+      "importance": 2,
+      "tags": [
+        "SH",
+        "장기전세주택",
+        "청약"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    }
+  ],
+  "usage": {
+    "model": "gpt-6.1-sol",
+    "calls": 6,
+    "errors": 0,
+    "input_tokens": 13785,
+    "cached_tokens": 0,
+    "output_tokens": 4656,
+    "reasoning_tokens": 102,
+    "cost_usd": 0.0741,
+    "cost_krw": 104
+  }
+}
