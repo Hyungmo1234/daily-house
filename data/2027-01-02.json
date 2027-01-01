@@ -1,0 +1,1033 @@
+{
+  "date": "2027-01-02",
+  "date_label": "2027년 1월 2일 (토)",
+  "generated_at": "2027-01-02T00:47+09:00",
+  "keywords_searched": [
+    "부동산",
+    "아파트 매매",
+    "전세",
+    "청약",
+    "주택담보대출",
+    "분양",
+    "재건축"
+  ],
+  "overview": "새해 일부 금융기관이 대출 제한을 풀며 주택 구입·대환 자금의 문턱을 낮추고 있습니다. 반면 서울은 월세 부담과 재건축 비용 상승이 두드러집니다. 집값 전망도 엇갈려 실수요자는 대출 여건과 실제 주거비를 함께 따져야 합니다.",
+  "keywords": [
+    "대출규제",
+    "주택담보대출",
+    "서울집값",
+    "전세",
+    "주택공급",
+    "분양",
+    "재건축",
+    "실거주"
+  ],
+  "headline_ids": [
+    "0c1029c75f02",
+    "15752837b6bd",
+    "b54469fd88a2"
+  ],
+  "categories": {
+    "전월세": 5,
+    "금리·대출": 2,
+    "재건축·개발": 5,
+    "기타": 1,
+    "매매·시세": 5,
+    "분양·청약": 7,
+    "정책·규제": 3
+  },
+  "raw_count": 155,
+  "articles": [
+    {
+      "id": "15752837b6bd",
+      "title": "서울 아파트 평균 월세 100만원 미만 자치구 사라졌다… 최고 월세는 한...",
+      "url": "https://www.kmib.co.kr/article/20270101500296",
+      "naver_url": "https://n.news.naver.com/mnews/article/005/0001894781?sid=101",
+      "source": "국민일보",
+      "description": "월세 상승세의 배경에는 가속화하는 전세의 월세화가 자리하고 있다. 신규 주택 공급이 부진한 가운데 토지거래허가구역 지정에 따른 실거주 의무 등으로 전세 공급이 위축됐다. 전셋값 상승과 전세대출 규제...",
+      "published_at": "2027-01-01T17:23+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 9,
+      "category": "전월세",
+      "summary": [
+        "서울 아파트 평균 월세 100만원 미만 자치구가 사라짐",
+        "전세의 월세화 가속이 월세 상승 배경으로 제시됨",
+        "신규 주택 공급 부진과 실거주 의무 등으로 전세 공급 위축"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울",
+        "아파트 월세",
+        "전세의 월세화"
+      ],
+      "why": "서울 모든 자치구의 아파트 평균 월세가 100만원 이상으로 올라 세입자의 주거비 부담이 커졌습니다. 전세 공급 위축도 겹쳐 계약 만기를 앞둔 세입자는 예산 점검이 중요합니다.",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "0c1029c75f02",
+      "title": "새해 대출 문턱 낮추는 은행들…KB·하나, 대출 제한 완화",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190126.html",
+      "naver_url": "https://n.news.naver.com/mnews/article/448/0000661019?sid=101",
+      "source": "TV조선",
+      "description": "KB국민은행도 오는 4일부터 모기지보험(MCI·MCG)가입과 타행 대환 목적의 주택담보대출 판매를 재개한다. MCI·MCG는 주담대를 받을 때 함께 가입하는 보험이다. 보험에 가입하지 못하면 소액 임차 보증금을 뺀 금액만...",
+      "published_at": "2027-01-01T15:48+09:00",
+      "keywords": [
+        "주택담보대출"
+      ],
+      "relevance": 4,
+      "category": "금리·대출",
+      "summary": [
+        "KB국민은행과 하나은행이 새해 대출 제한을 완화함",
+        "KB국민은행은 4일부터 MCI·MCG 가입을 재개함",
+        "KB국민은행은 타행 대환 목적 주담대 판매도 재개함"
+      ],
+      "importance": 4,
+      "tags": [
+        "KB국민은행",
+        "하나은행",
+        "주택담보대출"
+      ],
+      "why": "KB·하나은행의 대출 제한 완화로 실수요자의 자금 조달 선택지가 넓어집니다. 주담대 대환을 원하는 차주라면 KB의 판매 재개와 보증 가입 재개를 확인할 만합니다.",
+      "duplicates": 5,
+      "related": [
+        {
+          "source": "polinews.co.kr",
+          "title": "새해 은행권 대출 문턱 낮아진다…신용대출 한도 확대·주담대 대환 재...",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=752155"
+        },
+        {
+          "source": "조선일보",
+          "title": "은행권 대출 문턱 낮춘다",
+          "url": "https://www.chosun.com/economy/stock-finance/2027/01/02/25CSTFIQ5BEQLEHOPQXRUQK43E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+        },
+        {
+          "source": "kpenews.com",
+          "title": "가계대출 총량 관리에 닫았던 문 다시 연다..신용대출 한도 확대·주담...",
+          "url": "https://kpenews.com/View.aspx?No=4382774"
+        },
+        {
+          "source": "gukjenews.com",
+          "title": "연봉 7,000만 원 직장인 마이너스통장 2,000만 원 더 열린다",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798536"
+        },
+        {
+          "source": "국민일보",
+          "title": "“드디어 대출받을 수 있나요”… 새해 은행권 빗장 풀린다",
+          "url": "https://www.kmib.co.kr/article/20270101500126"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "b54469fd88a2",
+      "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
+      "url": "https://www.mk.co.kr/article/12247843",
+      "naver_url": "https://n.news.naver.com/mnews/article/009/0005785829?sid=101",
+      "source": "매일경제",
+      "description": "준공 후 2년이 지나도록 잔금이나 전세보증금 문제로 새 아파트에 입주하지 못한 조합원도 있다. 공사비 급등은 조합원들의 부담을 더욱 키우고 있다. 주거환경연구원에 따르면 서울 정비사업장의 3.3㎡당 평균...",
+      "published_at": "2027-01-01T17:34+09:00",
+      "keywords": [
+        "전세",
+        "재건축"
+      ],
+      "relevance": 5,
+      "category": "재건축·개발",
+      "summary": [
+        "강남 은마 재건축에 가구당 9억 원 필요 보도",
+        "공사비 급등으로 재건축 조합원들의 부담 확대",
+        "준공 후 2년 지나도 잔금·전세보증금 문제로 미입주 사례"
+      ],
+      "importance": 3,
+      "tags": [
+        "은마아파트",
+        "재건축",
+        "공사비"
+      ],
+      "why": "은마 재건축에 가구당 9억원이 필요하다는 보도로 조합원의 자금 부담이 부각됐습니다. 재건축 투자자는 매입가격뿐 아니라 공사비 상승에 따른 추가 부담도 살펴야 합니다.",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "c04a04c1a4e1",
+      "title": "감사원, “수조 원 이익 전망 LH, 재산정 시 4조 원 손실”",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754257&ref=A",
+      "naver_url": "https://n.news.naver.com/mnews/article/056/0012324604?sid=101",
+      "source": "KBS",
+      "description": "8천억 원 세전이익 전망이 제시됐지만 재산정 결과 3조 9천억 원 손실로 계산됐다고 지적했습니다. 감사원은 분양주택 분야 세전이익이 과하게 전망됐고, 직접 시행 증가로 토지 매출총이익도 감소한다고 지적했습니다.",
+      "published_at": "2027-01-01T22:47+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 5,
+      "category": "기타",
+      "summary": [
+        "감사원, LH 세전이익 전망 재산정 결과 지적",
+        "8천억 원 이익 전망이 재산정 후 3조 9천억 원 손실",
+        "분양주택 이익 과대 전망과 직접 시행 증가 영향 지적"
+      ],
+      "importance": 4,
+      "tags": [
+        "감사원",
+        "LH",
+        "분양주택"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "cbe1f4dca571",
+      "title": "2년 만에 꺾인 서울 집값‥올해(2027)는 내 집 마련 쉬워지나?",
+      "url": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004739_37004.html",
+      "naver_url": "https://n.news.naver.com/mnews/article/214/0001545823?sid=101",
+      "source": "imnews.imbc.com",
+      "description": "올해 서울 아파트 입주 물량은 작년보다도 2천여 가구 더 줄어들 전망입니다. 4년 임대차 계약이 끝나는 세입자들에, 인구가 많은 90년대생들까지 주택시장에 진입하면서 전월세값은 물론 매매가격까지 자극할 수...",
+      "published_at": "2027-01-01T20:27+09:00",
+      "keywords": [
+        "아파트 매매",
+        "주택담보대출"
+      ],
+      "relevance": 9,
+      "category": "매매·시세",
+      "summary": [
+        "서울 집값이 2년 만에 꺾였다는 내용의 보도",
+        "올해 서울 아파트 입주 물량은 작년보다 2천여 가구 감소 전망",
+        "임대차 만기 세입자와 90년대생의 주택시장 진입 언급"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울 집값",
+        "입주 물량",
+        "주택시장"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "15161ce8cb12",
+      "title": "\"올해 서울 집값 내린다\"",
+      "url": "https://www.hankyung.com/article/2027010152621",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005372248?sid=101",
+      "source": "한국경제",
+      "description": "입주 물량 감소와 실거주 의무 등에 따른 전세 매물 부족을 주요 원인으로 꼽았다. 올해 부동산시장의 핵심 변수(중복 응답)로는 대출 규제와 금리 인상을 지목한 전문가가 각각 51명으로 가장 많았다.",
+      "published_at": "2027-01-01T17:38+09:00",
+      "keywords": [
+        "전세",
+        "분양",
+        "청약",
+        "재건축"
+      ],
+      "relevance": 6,
+      "category": "매매·시세",
+      "summary": [
+        "올해 서울 집값이 하락할 것이라는 전망",
+        "입주 감소와 실거주 의무를 전세 매물 부족 원인으로 지목함",
+        "대출 규제와 금리 인상을 핵심 변수로 꼽은 전문가 각각 51명"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울 집값",
+        "대출 규제",
+        "금리 인상"
+      ],
+      "why": "",
+      "duplicates": 3,
+      "related": [
+        {
+          "source": "한국경제",
+          "title": "전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전'",
+          "url": "https://www.hankyung.com/article/2027010152161"
+        },
+        {
+          "source": "한국경제",
+          "title": "\"이재명 정부 부동산 정책 100점 만점에 41점\"",
+          "url": "https://www.hankyung.com/article/2027010152171"
+        },
+        {
+          "source": "한국경제",
+          "title": "내 집 마련 적기…\"빠를수록 좋다\" \"하반기\" 팽팽",
+          "url": "https://www.hankyung.com/article/2027010152181"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "bf5dcbe24d47",
+      "title": "\"곧 전세 만기인데 어쩌나\" 전문가 95% 상승 전망…서울시 대책은",
+      "url": "https://www.mt.co.kr/estate/2027/01/01/2027010116214498569",
+      "naver_url": "https://n.news.naver.com/mnews/article/008/0005462815?sid=101",
+      "source": "머니투데이",
+      "description": "서울시가 학계·금융·주택시장·건설업계 등 전문가 42명으로 구성된 모니터링단을 대상으로 설문조사를 실시한 결과 응답자의 76%가 올해 서울 아파트 매매가격 상승을, 95%가 전셋값 상승을 전망했다. 전월세 가격이...",
+      "published_at": "2027-01-01T17:00+09:00",
+      "keywords": [
+        "아파트 매매",
+        "주택담보대출",
+        "분양",
+        "재건축"
+      ],
+      "relevance": 6,
+      "category": "전월세",
+      "summary": [
+        "서울시가 전문가 42명으로 구성된 모니터링단 설문 실시",
+        "응답자 95%가 올해 서울 아파트 전셋값 상승 전망",
+        "응답자 76%가 올해 서울 아파트 매매가격 상승 전망"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울시",
+        "전셋값",
+        "전문가 설문"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "df32a8f4fbfc",
+      "title": "대출 문턱 높이자 비규제지역으로⋯경기 청약 수요 136% 급증",
+      "url": "https://www.etoday.co.kr/news/view/2667228",
+      "naver_url": "https://www.etoday.co.kr/news/view/2667228",
+      "source": "이투데이",
+      "description": "1일 국토교통부 실거래가 공개시스템 자료를 보면 2025년 10·15 주택시장 안정화 대책 전후 3개월간 경기도 내 12개 토지거래허가 규제지역의 아파트 매매거래량은 1만3035건에서 7443건으로 42.9% 감소했다. 반면 대책...",
+      "published_at": "2027-01-01T15:02+09:00",
+      "keywords": [
+        "아파트 매매",
+        "청약",
+        "주택담보대출",
+        "분양"
+      ],
+      "relevance": 7,
+      "category": "분양·청약",
+      "summary": [
+        "대출 문턱 상승 속 경기 비규제지역 청약 수요 136% 급증",
+        "10·15 대책 전후 경기 12개 규제지역 거래량 비교",
+        "아파트 매매 1만3035건에서 7443건으로 42.9% 감소"
+      ],
+      "importance": 4,
+      "tags": [
+        "경기도",
+        "비규제지역",
+        "10·15 대책"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "97cf3c226619",
+      "title": "[신년사]추미애 경기지사 “도민의 소망을 이루는 것이 가장 값진 성과...",
+      "url": "https://www.etnews.com/20270101000086",
+      "naver_url": "https://n.news.naver.com/mnews/article/030/0003502889?sid=102",
+      "source": "전자신문",
+      "description": "분양가의 25%를 부담해 입주하고 20년에 걸쳐 나머지 지분을 취득하는 방식으로, 지난해 첫 공급에 2만여건 청약이 몰렸다. 추 지사는 “내 집 마련의 꿈을 이룰 수 있다는 희망을 보았다”며 “지분적립형 분양주택을...",
+      "published_at": "2027-01-01T14:16+09:00",
+      "keywords": [
+        "청약",
+        "분양"
+      ],
+      "relevance": 5,
+      "category": "분양·청약",
+      "summary": [
+        "지분적립형 분양주택은 분양가 25% 부담으로 입주하는 방식",
+        "입주 후 20년에 걸쳐 나머지 지분을 취득하는 구조",
+        "지난해 첫 공급에 2만여건의 청약이 몰림"
+      ],
+      "importance": 4,
+      "tags": [
+        "경기도",
+        "지분적립형 분양주택"
+      ],
+      "why": "",
+      "duplicates": 3,
+      "related": [
+        {
+          "source": "nspna.com",
+          "title": "[신년사] 추미애 경기지사 “도민의 소망이 경기도의 길…더 부지런히 ...",
+          "url": "https://www.nspna.com/news/?mode=view&newsid=842976"
+        },
+        {
+          "source": "metroseoul.co.kr",
+          "title": "경기도 추미애 지사, \"도민의 행복이 경기도의 행복\"",
+          "url": "https://www.metroseoul.co.kr/article/20261231500349"
+        },
+        {
+          "source": "eroun.net",
+          "title": "추미애 경기도지사 \"1425만 도민의 소망이 경기도가 가야 할 길\"",
+          "url": "https://www.eroun.net/news/articleView.html?idxno=101349"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "0cc4eb1f1d6c",
+      "title": "“4번 다시 태어나야 가능”…월급 32% 오를때 서울 분양가 138% 올랐다",
+      "url": "https://www.mk.co.kr/article/12247680",
+      "naver_url": "https://n.news.naver.com/mnews/article/009/0005785700?sid=101",
+      "source": "매일경제",
+      "description": "2017년부터 2025년까지 분석 집값상승률, 임금상승률의 4배 아파트 매매가도 127% 상승해 2017년부터 2025년까지 근로자 월평균 임금이 32% 오르는 동안 서울 아파트 평균 분양가는 138% 상승한 것으로 나타났다....",
+      "published_at": "2027-01-01T13:08+09:00",
+      "keywords": [
+        "아파트 매매",
+        "청약",
+        "분양"
+      ],
+      "relevance": 7,
+      "category": "분양·청약",
+      "summary": [
+        "2017~2025년 근로자 월평균 임금이 32% 상승함",
+        "같은 기간 서울 아파트 평균 분양가는 138% 상승함",
+        "같은 기간 서울 아파트 매매가격도 127% 상승함"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울 분양가",
+        "임금상승률",
+        "아파트 매매가"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "jibs.co.kr",
+          "title": "40년 숨만 쉬고 모아야 서울 새 아파트 한 채...월급쟁이 내 집 꿈 멀어...",
+          "url": "https://www.jibs.co.kr/news/articles/articlesDetail/69385?feed=na"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "6bc02da10c08",
+      "title": "[이슈+]'보유'에서 '실거주'로 바뀐 2027 부동산…세제·금융 조이고 공...",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=122442",
+      "naver_url": "https://www.businessplus.kr/news/articleView.html?idxno=122442",
+      "source": "businessplus.kr",
+      "description": "올해 계약분부터 수도권·규제지역 아파트를 실거주 이력 없이 임대 중인 1주택자는 전세대출 보증이... ◇매매 전망 엇갈린 연구기관…전세 강세·양극화는 공통 진단 올해 집값 흐름을 둘러싼 주요 연구기관의...",
+      "published_at": "2027-01-01T11:56+09:00",
+      "keywords": [
+        "아파트 매매",
+        "청약",
+        "주택담보대출"
+      ],
+      "relevance": 9,
+      "category": "정책·규제",
+      "summary": [
+        "2027 부동산 세제·금융의 실거주 중심 변화 조명",
+        "수도권·규제지역 임대 1주택자의 전세대출 보증 문제 언급",
+        "주요 연구기관은 매매 전망 엇갈리나 전세 강세 공통 진단"
+      ],
+      "importance": 4,
+      "tags": [
+        "실거주",
+        "전세대출 보증",
+        "전세"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "e694afb60e45",
+      "title": "\"누구는 10억 벌었다는데\"…벼락거지 된 집주인 '눈물' [아파트 계급사...",
+      "url": "https://www.hankyung.com/article/2026122861356",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005372144?sid=101",
+      "source": "한국경제",
+      "description": "과거 10년 서울 집값 10억 오를 때 지방 광역시 1억 상승 그쳐 1일 KB부동산에 따르면, 지난해 12월 기준 서울 아파트 평균 매매가격은 16억4037만원으로 집계됐다. 10년 전인 2016년 12월(5억9670만원)과 비교하면 174.9% 높은...",
+      "published_at": "2027-01-01T10:01+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 5,
+      "category": "매매·시세",
+      "summary": [
+        "지난해 12월 서울 아파트 평균 매매가 16억4037만원",
+        "2016년 12월 평균 매매가보다 174.9% 상승함",
+        "10년간 서울 집값 10억원 상승 때 지방 광역시는 1억원 상승"
+      ],
+      "importance": 4,
+      "tags": [
+        "서울",
+        "지방 광역시",
+        "KB부동산"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "f7a2707636db",
+      "title": "\"9년 임대했는데요?\"…세무서는 \"7년 9개월\" [세금, 그 후]",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01079126648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "naver_url": "https://n.news.naver.com/mnews/article/018/0006433746?sid=101",
+      "source": "이데일리",
+      "description": "1년 전 세입자와 맺은 전세 계약을 연장해 2025년 3월까지 임대를 주고, 계약이 만료된 이후 그해 8월 주택을 매도한 것이다. 그러나 김씨는 민간임대주택사업자로서 8년 의무 임대를 채우고, 임대 기간 동안 임대료...",
+      "published_at": "2027-01-02T00:01+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 4,
+      "category": "정책·규제",
+      "summary": [
+        "9년 임대 주장에 세무서는 7년 9개월로 판단함",
+        "전세 계약을 연장해 2025년 3월까지 임대함",
+        "계약 만료 이후인 같은 해 8월 주택을 매도함"
+      ],
+      "importance": 3,
+      "tags": [
+        "민간임대주택",
+        "의무 임대기간",
+        "주택 매도"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "fb0cd71e3de8",
+      "title": "전세보증 사고 줄었지만…지역별 위험 격차 여전",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754162&ref=A",
+      "naver_url": "https://n.news.naver.com/mnews/article/056/0012324569?sid=101",
+      "source": "KBS",
+      "description": "[오윤경/동의대 부동산자산경영학과 교수 : \"최근 주택 가격이 하락하거나 거래가 위축된 지역에서는... [이영래/부동산서베이 대표 : \"2024년 이후부터 전세사기가 본격적으로 증가했는데요. 그 이후부터 2년 정도 시간이...",
+      "published_at": "2027-01-01T21:50+09:00",
+      "keywords": [
+        "부동산",
+        "전세"
+      ],
+      "relevance": 5,
+      "category": "전월세",
+      "summary": [
+        "전세보증 사고 감소에도 지역별 위험 격차 여전함",
+        "주택가격 하락·거래 위축 지역에 대한 전문가 발언 소개",
+        "2024년 이후 전세사기 본격 증가했다는 진단 제시"
+      ],
+      "importance": 3,
+      "tags": [
+        "전세보증 사고",
+        "전세사기",
+        "지역 격차"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "66814ede3019",
+      "title": "걷는 사람 없는 혁신도시의 민낯…상가 텅텅 비었다",
+      "url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5239396",
+      "naver_url": "https://n.news.naver.com/mnews/article/057/0001985138?sid=102",
+      "source": "MBN",
+      "description": "이처럼 이면도로에 있는 상가는 분양 이후 단 한 차례도 임대가 되지 않았습니다.\" 문을 열고 장사를 해도... 분양가의 20% 정도, 그 정도에서 낙찰도 되고, 그 가격도 낙찰이 안 되는 경우가 있으니까요.\" 현재...",
+      "published_at": "2027-01-01T19:51+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 7,
+      "category": "매매·시세",
+      "summary": [
+        "혁신도시 상가의 공실 실태를 다룬 보도",
+        "분양 후 한 번도 임대되지 않은 이면도로 상가 존재",
+        "분양가의 20% 수준에도 낙찰되지 않는 사례 언급"
+      ],
+      "importance": 3,
+      "tags": [
+        "혁신도시",
+        "상가",
+        "공실"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "c2a433128eb5",
+      "title": "한대희 군포시장, 도시정비와 시민 안전 중심으로 새해 시정 운영",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2037465",
+      "naver_url": "https://www.m-i.kr/news/articleView.html?idxno=2037465",
+      "source": "매일일보",
+      "description": "GTX-C 노선 본공사 착공과 재개발·재건축, 복합물류터미널 이전 대응의 초석을 다진 만큼 도시공간 혁신과 노후 주거환경 정비를 민선 9기의 최우선 과제로 꼽았다. 민선 9기 출범 이후 국민권익위원회 '종합청렴도 평가...",
+      "published_at": "2027-01-01T19:22+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 5,
+      "category": "재건축·개발",
+      "summary": [
+        "한대희 군포시장, 도시정비 중심의 새해 시정 제시",
+        "GTX-C 착공과 재개발·재건축 추진 기반 언급",
+        "도시공간 혁신과 노후 주거환경 정비를 최우선 과제로 제시"
+      ],
+      "importance": 3,
+      "tags": [
+        "군포시",
+        "도시정비",
+        "GTX-C"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "fieldnews.kr",
+          "title": "한대희 군포시장, 2027년 '대전환 실행의 해' 선언…도시 성장 기반 재편",
+          "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34400"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "4a95a58444bf",
+      "title": "신계용 과천시장, 신년사서 주택공급 대응과 민선 9기 시정 방향 제시",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2037462",
+      "naver_url": "https://www.m-i.kr/news/articleView.html?idxno=2037462",
+      "source": "매일일보",
+      "description": "원도심 면적의 1.7배에 이르는 4개 공공주택지구 조성이 동시에 진행되고 원도심 재건축과 재개발도 이어지고 있다고 설명했다. 정부가 경마공원 일대 추가 주택공급과 중앙행정기관 이전을 일방적으로 추진하고 있으며...",
+      "published_at": "2027-01-01T19:22+09:00",
+      "keywords": [
+        "재건축"
+      ],
+      "relevance": 5,
+      "category": "재건축·개발",
+      "summary": [
+        "신계용 과천시장, 신년사에서 주택공급 대응 방향 제시",
+        "원도심 면적 1.7배인 공공주택지구 4곳 동시 조성 중",
+        "경마공원 일대 추가 주택공급의 정부 일방 추진 언급"
+      ],
+      "importance": 3,
+      "tags": [
+        "과천시",
+        "공공주택지구",
+        "경마공원"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "e9882c59fbe4",
+      "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
+      "url": "https://www.hankyung.com/article/202701015332i",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005372312?sid=101",
+      "source": "한국경제",
+      "description": "새마을금고중앙회는 이번 조치로 신규 아파트 입주나 주택 매매 잔금 납부를 앞둔 회원의 자금 조달 부담이 줄어들 것으로 본다. 비수도권 자금 공급에도 도움이 될 것이라는 설명이다. 새마을금고는 점포의 약 70%가...",
+      "published_at": "2027-01-01T19:13+09:00",
+      "keywords": [
+        "아파트 매매",
+        "주택담보대출"
+      ],
+      "relevance": 5,
+      "category": "금리·대출",
+      "summary": [
+        "새마을금고가 출자 1년 미만 회원의 주담대를 재개함",
+        "중앙회는 입주·주택 매매 잔금 조달 부담 완화를 예상함",
+        "이번 조치가 비수도권 자금 공급에도 도움 될 것으로 설명함"
+      ],
+      "importance": 3,
+      "tags": [
+        "새마을금고",
+        "주택담보대출",
+        "비수도권"
+      ],
+      "why": "",
+      "duplicates": 5,
+      "related": [
+        {
+          "source": "서울신문",
+          "title": "새마을금고, 출자 1년 미만 회원도 주담대 허용",
+          "url": "https://www.seoul.co.kr/news/economy/finance/2027/01/01/20270101500040?wlog_tag3=naver"
+        },
+        {
+          "source": "매일경제",
+          "title": "새마을금고 대출 문턱 낮춘다 … 출자 1년 안돼도 주담대 가능",
+          "url": "https://www.mk.co.kr/article/12247806"
+        },
+        {
+          "source": "세계일보",
+          "title": "새마을금고, 출자 1년 미만 회원도 주담대 허용… 연초 가계대출 숨통",
+          "url": "https://www.segye.com/newsView/20270101505316?OutUrl=naver"
+        },
+        {
+          "source": "econovill.com",
+          "title": "새마을금고, 1년 미만 회원 주담대 허용",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=763153"
+        },
+        {
+          "source": "ngonews.kr",
+          "title": "새마을금고, 가입 1년 안 된 회원도 주택담보대출 허용",
+          "url": "https://www.ngonews.kr/news/articleView.html?idxno=247767"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "218c4eb1e2e5",
+      "title": "국평이라더니 씨가 말랐다…새 아파트 기다리던 사람들 '한숨'",
+      "url": "https://www.hankyung.com/article/2027010151701",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005372216?sid=101",
+      "source": "한국경제",
+      "description": "84㎡를 청약하기가 어려워지고 있다. 일반분양 407가구 중 전용 84㎡가 한 가구뿐인 단지도 있다. 조합원 우선 배정과 분담금 부담이 겹친 결과다. 선호도가 높은 주택형이 정작 일반 청약자에게는 갈수록 좁은...",
+      "published_at": "2027-01-01T17:12+09:00",
+      "keywords": [
+        "청약",
+        "분양",
+        "재건축"
+      ],
+      "relevance": 5,
+      "category": "분양·청약",
+      "summary": [
+        "전용 84㎡의 일반 청약 기회가 줄어드는 상황임",
+        "일반분양 407가구 중 84㎡가 한 가구인 단지도 있음",
+        "조합원 우선 배정과 분담금 부담이 겹친 결과임"
+      ],
+      "importance": 3,
+      "tags": [
+        "전용 84㎡",
+        "일반분양",
+        "조합원"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "239359a48420",
+      "title": "‘길 하나 차이’ 계양·대장신도시 기업 유치, 희비 엇갈린 이유",
+      "url": "https://www.hani.co.kr/arti/area/capital/1294660.html",
+      "naver_url": "https://n.news.naver.com/mnews/article/028/0002839557?sid=102",
+      "source": "한겨레",
+      "description": "특히 대장 새도시 토지매매계약은 아직 기반시설이 갖춰지고 공식 분양이 시작되기 전에 이뤄진 것이다. 그러다 보니 조성원가나 분양가도 완전히 확정된 것이 아니라고 한다. 부천시 관계자는 “국토부에서 현재 유치가...",
+      "published_at": "2027-01-01T14:28+09:00",
+      "keywords": [
+        "분양"
+      ],
+      "relevance": 6,
+      "category": "재건축·개발",
+      "summary": [
+        "계양·대장신도시의 기업 유치 성과 차이를 다룬 보도",
+        "대장신도시 토지매매계약은 기반시설 조성·공식 분양 전 체결",
+        "대장신도시 조성원가와 분양가는 완전히 확정되지 않은 상태"
+      ],
+      "importance": 3,
+      "tags": [
+        "계양신도시",
+        "대장신도시",
+        "기업 유치"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "5f749c269e9f",
+      "title": "'최대어' 디에이치 반포 124,새해 첫 분양시장 출격… 1801세대 일반분양",
+      "url": "https://www.hankookilbo.com/news/article/A2027010113180003941?did=NA",
+      "naver_url": "https://n.news.naver.com/mnews/article/469/0000974991?sid=101",
+      "source": "한국일보",
+      "description": "서울 재건축 분양시장의 최대어로 꼽히는 디에이치 반포 124가 새해 첫 주 청약 접수에 나선다.... 1일 부동산 전문 리서치업체 리얼투데이에 따르면 1월 첫 주 전국 6곳에서 총 2,083가구의 청약 접수가...",
+      "published_at": "2027-01-01T13:58+09:00",
+      "keywords": [
+        "청약",
+        "부동산",
+        "분양",
+        "재건축"
+      ],
+      "relevance": 5,
+      "category": "분양·청약",
+      "summary": [
+        "디에이치 반포 124가 새해 첫 주 청약 접수에 나섬",
+        "디에이치 반포 124의 일반분양 물량은 1801세대",
+        "1월 첫 주 전국 6곳에서 총 2083가구 청약 접수 예정"
+      ],
+      "importance": 3,
+      "tags": [
+        "디에이치 반포 124",
+        "일반분양",
+        "청약"
+      ],
+      "why": "",
+      "duplicates": 6,
+      "related": [
+        {
+          "source": "세계일보",
+          "title": "새해 첫 청약 물량 86%가 반포 한 단지에…전용 84㎡ 최고 35억",
+          "url": "https://www.segye.com/newsView/20270101505955?OutUrl=naver"
+        },
+        {
+          "source": "economist.co.kr",
+          "title": "현대건설, '디에이치 반포124' 1801가구 일반분양…내달 4일 청약 시작",
+          "url": "https://economist.co.kr/article/view/ecn202612310028"
+        },
+        {
+          "source": "mediapen.com",
+          "title": "2027년 정초부터 분양 '큰 장'…대장주 '반포124'도 출격",
+          "url": "https://www.mediapen.com/news/view/1148395"
+        },
+        {
+          "source": "문화일보",
+          "title": "새해 첫 주 ‘20억 로또’ 단지 뜬다…‘반포124’ 5일 일반분양",
+          "url": "https://www.munhwa.com/article/11642700?ref=naver"
+        },
+        {
+          "source": "데일리안",
+          "title": "[주간분양] 새해부터 ‘20억 로또’ 뜬다…디에이치 반포124, 5일 청약",
+          "url": "https://www.dailian.co.kr/news/view/1733815/?sc=Naver"
+        },
+        {
+          "source": "뉴시스",
+          "title": "새해 첫 주 '20억 로또' 단지 뜬다…'반포124' 5일 일반분양",
+          "url": "https://www.newsis.com/view/NISX20261230_0003930070"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "dfc732bc7eab",
+      "title": "KTX 뚫리자 집값 40% 상승⋯지방 고속철도 정차도시 ‘눈길’",
+      "url": "https://www.etoday.co.kr/news/view/2667220",
+      "naver_url": "https://www.etoday.co.kr/news/view/2667220",
+      "source": "이투데이",
+      "description": "한국부동산원에 따르면 지난해 1월부터 12월 14일까지 순천시의 아파트 매매가격은 2.59% 상승했다. 같은 기간 인접한 광양시와 여수시의 아파트값이 각각 2.03%, 4.08% 하락한 것과 대조적이다. 다른 고속철도...",
+      "published_at": "2027-01-01T12:02+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 6,
+      "category": "매매·시세",
+      "summary": [
+        "지난해 1월~12월 14일 순천 아파트값 2.59% 상승함",
+        "같은 기간 광양 아파트 매매가격은 2.03% 하락함",
+        "같은 기간 여수 아파트 매매가격은 4.08% 하락함"
+      ],
+      "importance": 3,
+      "tags": [
+        "순천시",
+        "고속철도",
+        "아파트값"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "427e1fea0fe7",
+      "title": "12억 집 사느니 월세 100만원 100년?…계산법의 '함정' [팩트 줌인]",
+      "url": "https://www.hankyung.com/article/202612313758v",
+      "naver_url": "https://n.news.naver.com/mnews/article/015/0005372165?sid=101",
+      "source": "한국경제",
+      "description": "한국부동산원에 따르면 지난달 서울 아파트의 평균 매매가격 대비 전세가격 비율은 52.6%로 이를 12억원짜리 아파트에 적용하면 전셋값은 6억3100만원 정도다. 여기에 KB부동산이 집계한 지난달 서울 아파트...",
+      "published_at": "2027-01-01T12:01+09:00",
+      "keywords": [
+        "아파트 매매",
+        "전세"
+      ],
+      "relevance": 7,
+      "category": "전월세",
+      "summary": [
+        "12억원 주택 매수와 월세 100만원 비교 계산을 다룸",
+        "지난달 서울 아파트의 매매가격 대비 전세가격 비율은 52.6%",
+        "12억원 아파트에 적용한 전셋값은 약 6억3100만원"
+      ],
+      "importance": 3,
+      "tags": [
+        "서울 아파트",
+        "전세가율",
+        "월세"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "전자신문",
+          "title": "“12억 집 사느니 월세 100만원에 100년이 이득”…'자가 포기' 주장에 ...",
+          "url": "https://www.etnews.com/20270101000090"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "194b8771b067",
+      "title": "전세? 무조건 오른다…전문가 20명, 단 한 명도 이견 없었다 [2027 주택시...",
+      "url": "https://biz.heraldcorp.com/article/10985362?ref=naver",
+      "naver_url": "https://n.news.naver.com/mnews/article/016/0002744197?sid=101",
+      "source": "헤럴드경제",
+      "description": "세 부담 강화가 서울 아파트 매매가격에 미칠 영향에 대해서는 상승을 억제하거나 하락 압력으로 작용할 것이라는 전망이 상대적으로 많았다. 전문가들에게 지난해 세제개편안이 서울 아파트 매매가격에 어떤 영향을...",
+      "published_at": "2027-01-01T11:31+09:00",
+      "keywords": [
+        "아파트 매매"
+      ],
+      "relevance": 6,
+      "category": "전월세",
+      "summary": [
+        "주택시장 전문가 20명 모두 전세가격 상승 전망",
+        "세 부담 강화의 서울 아파트 매매가격 영향 조사",
+        "상승 억제나 하락 압력으로 작용한다는 전망이 상대적 우세"
+      ],
+      "importance": 3,
+      "tags": [
+        "전세가격",
+        "서울 아파트",
+        "세 부담"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": true
+    },
+    {
+      "id": "50a02091d397",
+      "title": "[신년사]이재갑 안동시의회 의장",
+      "url": "https://www.ekn.kr/web/view.php?key=20270101027520057",
+      "naver_url": "https://www.ekn.kr/web/view.php?key=20270101027520057",
+      "source": "에너지경제",
+      "description": "수도권의 높은 주거비와 불안정한 전세 여건을 감안해, 그동안 임대 위주로 운영돼 온 안동빌딩을 원점에서 재검토하고 집행부와 긴밀히 협력해 안동학숙 조성을 비롯한 실질적인 해법을 찾겠습니다. 둘째...",
+      "published_at": "2027-01-01T22:10+09:00",
+      "keywords": [
+        "전세"
+      ],
+      "relevance": 2,
+      "category": "정책·규제",
+      "summary": [
+        "이재갑 안동시의회 의장이 신년사에서 주거 문제 언급",
+        "임대 위주로 운영해 온 안동빌딩의 원점 재검토 제시",
+        "집행부와 협력해 안동학숙 조성 등 해법 모색 방침"
+      ],
+      "importance": 2,
+      "tags": [
+        "안동시의회",
+        "안동빌딩",
+        "안동학숙"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "imaeil.com",
+          "title": "[신년사] 이재갑 안동시의회 의장 \"안동학숙 조성 모색·국립보훈요양원...",
+          "url": "https://www.imaeil.com/page/view/2027010100254749611"
+        }
+      ],
+      "source_known": true
+    },
+    {
+      "id": "6000c81c1c2b",
+      "title": "서울시의회 주택공간위, 국내 첫 공공임대 재정비 하계5단지 착공식 참...",
+      "url": "https://www.cnbizm.com/news/articleView.html?idxno=326590",
+      "naver_url": "https://www.cnbizm.com/news/articleView.html?idxno=326590",
+      "source": "cnbizm.com",
+      "description": "한편, 주택공간위원회는 주택실, 미래공간기획관, 디지털도시국, 서울주택도시개발공사, 서울AI재단의 업무를 관장하며, 서울시의 주택행정의 종합기획 조정, 공공주택 및 임대주택 건설 공급, 주택재개발ㆍ재건축...",
+      "published_at": "2027-01-01T17:10+09:00",
+      "keywords": [
+        "재건축",
+        "전세"
+      ],
+      "relevance": 7,
+      "category": "재건축·개발",
+      "summary": [
+        "국내 첫 공공임대 재정비 하계5단지 착공식 보도",
+        "서울시의회 주택공간위원회의 착공식 참석 소식",
+        "주택공간위는 공공·임대주택 공급 관련 업무 관장"
+      ],
+      "importance": 2,
+      "tags": [
+        "하계5단지",
+        "공공임대",
+        "서울시의회"
+      ],
+      "why": "",
+      "duplicates": 1,
+      "related": [
+        {
+          "source": "bizwnews.com",
+          "title": "국내 1호 영구임대 '하계5단지' 첫 삽…여야·서울시 의회, 주거복지 성...",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=157133"
+        }
+      ],
+      "source_known": false
+    },
+    {
+      "id": "fa0d57d247fb",
+      "title": "청년 임대주택 신청도 AI로…집지켜, LH 서울 청약 9% 지원",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900495",
+      "naver_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900495",
+      "source": "hansbiz.co.kr",
+      "description": "플다 제공 | 서울=한스경제 김진영 기자 | 공공임대주택 청약에도 인공지능(AI) 활용이 확산하고 있다.... 집지켜의 'AI와 함께 신청하기'는 이용자가 선택한 공공임대주택의 청약 절차를 AI가 단계별로 지원하는 유료...",
+      "published_at": "2027-01-01T14:16+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 8,
+      "category": "분양·청약",
+      "summary": [
+        "공공임대주택 청약에도 AI 활용이 확산하는 상황임",
+        "집지켜가 LH 서울 청약의 9%를 지원함",
+        "선택한 공공임대주택 신청 절차를 AI가 유료 지원함"
+      ],
+      "importance": 2,
+      "tags": [
+        "집지켜",
+        "공공임대주택",
+        "AI 청약"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    },
+    {
+      "id": "16a10c6c28fa",
+      "title": "세종스마트시티 엘 수자인, '오피스텔 125실' 분양...1월 2일 견본주택 ...",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=156654",
+      "naver_url": "http://www.bizwnews.com/news/articleView.html?idxno=156654",
+      "source": "bizwnews.com",
+      "description": "청약통장 없이 신청할 수 있으며 2027년 1월 2일 견본주택을 개관한 뒤 1월 6일부터 청약을 받는다고 한다. 당첨자 발표는 1월 7일, 계약은 1월 8일 예정이다. 앞서 진행된 아파트 1순위 청약에는 8892건이 접수돼...",
+      "published_at": "2027-01-01T13:30+09:00",
+      "keywords": [
+        "청약"
+      ],
+      "relevance": 8,
+      "category": "분양·청약",
+      "summary": [
+        "세종스마트시티 엘 수자인 오피스텔 125실 분양",
+        "2027년 1월 2일 견본주택 개관 후 6일 청약 예정",
+        "청약통장 없이 신청 가능하며 1월 8일 계약 예정"
+      ],
+      "importance": 2,
+      "tags": [
+        "세종스마트시티 엘 수자인",
+        "오피스텔"
+      ],
+      "why": "",
+      "duplicates": 0,
+      "related": [],
+      "source_known": false
+    }
+  ],
+  "usage": {
+    "model": "gpt-6.1-sol",
+    "calls": 6,
+    "errors": 0,
+    "input_tokens": 13634,
+    "cached_tokens": 0,
+    "output_tokens": 5033,
+    "reasoning_tokens": 133,
+    "cost_usd": 0.0776,
+    "cost_krw": 109
+  }
+}
